@@ -48,7 +48,7 @@ Der Mitarbeiter prüft, ob die Dimensionen und Metriken in Ihrem Projekt Ihrer C
 
 ## Beginnen Sie mit einem schrittweisen Plan von AA zu CJA
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508684/?captions=ger&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
