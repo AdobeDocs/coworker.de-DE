@@ -45,7 +45,7 @@ Erfahren Sie, wie das ACA-Implementierungshandbuch in CX Enterprise Coworker ein
 - Unterschiede zwischen den Plänen einer bestehenden CJA-Bereitstellung und einer eigenständigen Content Analytics-Implementierung.
 - Erfahren Sie, wie Sie den Fortschritt verfolgen, Annahmen überarbeiten und Implementierungsaufgaben in CSV und Jira exportieren.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508675/?captions=ger&learn=on&enablevpops)
 
 ## Hinzufügen von Content Analytics zu einer bestehenden CJA-Bereitstellung
 
