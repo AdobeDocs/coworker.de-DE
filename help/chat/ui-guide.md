@@ -41,7 +41,7 @@ Die folgende Tabelle zeigt, wo die einzelnen Erlebnisse verfügbar sind.
 
 Melden Sie sich mit Ihren Adobe-Anmeldeinformationen bei [!DNL Coworker] an.
 
-1. [Melden Sie sich mit Ihrer Adobe ID bei CX Enterprise an](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise).
+1. [Melden Sie sich mit Ihrer Adobe ID bei CX Enterprise an](https://experienceleague.adobe.com/de/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise).
 
    Nach der Anmeldung können Sie [!DNL Coworker] über das Programmmenü [!DNL CX Enterprise] oder über einen direkten Link öffnen:
 
@@ -64,7 +64,7 @@ Links unten in der Benutzeroberfläche können Sie Optionen und Voreinstellungen
 | Einstellung/Option | Verwenden Sie sie für folgende Zwecke: |
 | --- | --- |
 | Kontoname und E-Mail | Bestätigen Sie, mit welchem Adobe-Konto Sie angemeldet sind. |
-| **[!UICONTROL Benachrichtigungen]** (Glockensymbol) | [Benachrichtigungen anzeigen](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
+| **[!UICONTROL Benachrichtigungen]** (Glockensymbol) | [Benachrichtigungen anzeigen](https://experienceleague.adobe.com/de/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
 | **[!UICONTROL Design]** | Wechseln Sie zwischen den hellen und dunklen Designs. |
 | **[!UICONTROL App-Einstellungen]** | Anzeigen von Kontodetails und Arbeitsbereich-Einstellungen. |
 | **[!UICONTROL Voreinstellungen]** | Konto öffnen [Voreinstellungen](https://experienceleague.adobe.com/de/docs/core-services/interface/features/account-preferences). Der Pfeil zeigt an, dass die Seite außerhalb von Coworker geöffnet wird. |
