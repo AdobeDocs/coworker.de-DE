@@ -4,9 +4,9 @@ title: Versionshinweise zu CX Enterprise Coworker für Teams
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: bb309a69ffd855e0b7ac4d6a722a2ddf8850c9d8
+source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
 workflow-type: tm+mt
-source-wordcount: '4892'
+source-wordcount: '6232'
 ht-degree: 0%
 ---
 # Versionshinweise zu Adobe CX Enterprise Coworker für Teams {#release-notes}
@@ -14,6 +14,167 @@ ht-degree: 0%
 Die Versionen von Coworker for Teams basieren auf einem kontinuierlichen Bereitstellungsmodell, das eine besser skalierbare, schrittweise Implementierung von Funktionen ermöglicht.
 
 ## November 2026 {#nov-2026}
+
+**Veröffentlichungsdatum: 25. November 2026**
+
+* Folgen Sie dem Schritt-für-Schritt-Fortschritt des Assistenten direkt in Ihrem Gespräch
+* Überprüfen des vollständigen Fortschrittsverlaufs, während der Assistent noch arbeitet
+* Öffnen Sie die Konversationsvorschau direkt auf dem Campaign-Board
+* Bei Unterhaltungen bleibt die Leserposition bei der Größenänderung der Vorschau erhalten.
+* Fortschrittsaktualisierungen entsprechen der Textgröße Ihrer Konversation
+* Hochladen größerer Markendokumente ohne Einbettung in Nachrichten
+* Siehe Upload-Fortschritt und Abbruch von Dateien, bevor der Upload abgeschlossen ist
+* Ersatzdateien auswählen, wenn ein Upload nicht abgeschlossen werden kann
+* Fortfahren mit angeforderten Datei-Uploads, ohne den Ort Ihrer Konversation zu verlieren
+* Herunterladen von zuvor hochgeladenen Dateien direkt aus dem Konversationsverlauf
+* Vorschau hochgeladener Dokumente und Tabellen von Ihrem Campaign-Board aus
+* Entfernen von Dateien von einer Pinnwand, ohne die gespeicherten Originale zu löschen
+* Bilder zu Ihrem Brand Kit hinzufügen und in voller Größe in der Vorschau anzeigen
+* Neu gespeicherte Markenbilder bleiben während der Aktualisierung der Details sichtbar
+* Unerwünschte Markenlogos nach Bestätigung Ihrer Wahl löschen
+* Wenn verfügbar, werden Beschreibungen der sozialen Bilder jetzt mit Ihrem Entwurf gespeichert
+* Verschieben von E-Mail-Abschnitten zwischen Layouts mit klarerem Feedback zur Ablageposition
+* Abgebrochene E-Mails ziehen die Bearbeitungssteuerelemente zurück, ohne den Inhalt zu verschieben
+* Ereignisspezifische Eingabevorschläge werden vor Trend-Ideen angezeigt
+* Multiple-Choice-Antworten sind in beiden Themen leichter zu lesen
+* Titel und Beschreibungen der Kampagnentideen entsprechen Ihrer ausgewählten Sprache
+* Absender-Setup schlägt Details für Antwort an vor, während Ihre Änderungen beibehalten werden
+* Rufen Sie die für die Tastatur zugängliche Hilfe neben den Feldern zur Absendereinrichtung ab
+* Fehler bei der Absendereinrichtung erklären, ob beim Speichern oder Aktivieren etwas unternommen werden muss
+* Absender-Setup-Schritte passen bequemer auf kleinere Bildschirme
+
+**Veröffentlichungsdatum: 19. November 2026**
+
+* Kampagnenvorlagen bequem in der Vorschau anzeigen und Kampagnen von Ihrem Smartphone aus erstellen
+* E-Mails auf Mobilgeräten mit Pinch- und Zoom-Funktion, während die Größenanpassung der Touch-optimierten Elemente beibehalten wird
+* Angehängte Dateinamen bleiben ohne überlaufende schmale Bildschirme lesbar
+* Konversationen folgen neuen Antworten, ohne das Lesen früherer Nachrichten zu unterbrechen
+* Der Kampagnenfortschritt bleibt sichtbar, während die Erstellung der Social-Media-Inhalte abgeschlossen ist
+* In der Vorschau der sozialen Zielgruppe wird der Ladefortschritt angezeigt, bis Details eingehen
+* Launch-Überprüfung zeigt Ihre zuletzt gespeicherten Social-Media-Post-Bearbeitungen an
+* Social-Workflow-Beschriftungen werden sauber neben ihren Kanalsymbolen eingeblendet
+* Kampagneneinstellungen und -Workflows verwenden konsistente, erkennbare Symbole
+* Die Bereinigung der Beispielzielgruppe vermeidet wiederholte Versuche und behält nicht verwandte Änderungen bei
+* Kampagnen-Downloads verwenden den Namen Ihrer Markenidentität
+* Markenkarten priorisieren Logos und stellen wieder her, wenn Bilder nicht geladen werden können
+* Die Bildbearbeitung stoppt sicher, wenn der ursprüngliche Editor geschlossen wird
+* Bearbeiten Sie, sofern verfügbar, E-Mail-Bildbeschreibungen oder markieren Sie Bilder als dekorativ
+* Wenn verfügbar, versuchen Sie Beschreibungen von Social Media-Bildern, ohne sie zu speichern oder zu veröffentlichen
+* Die Geschäftseinrichtung füllt Website-Vorschläge aus, auch wenn die Kontodetails später eintreffen
+* Die Anleitung für das Geschäftsprofil stimmt überein mit der Verfügbarkeit eines Marken-Kits
+* Für persönliche Konten werden nicht mehr verfügbare Optionen zum Wechsel der Organisation angezeigt
+* Hilfe öffnet die aktuelle Dokumentation für Mitarbeiter für Teams .
+* Veraltete Adobe MAX-Kampagnenvorschläge wurden entfernt
+
+**Veröffentlichungsdatum: 11. November 2026**
+
+* Ändern des Marken-Kits einer Kampagne direkt in den Kampagneneinstellungen
+* Bestätigen von Markenänderungen, bevor sie auf neu generierte Inhalte angewendet werden
+* Details der sozialen Zielgruppe überprüfen, ohne die Konversation zu verlassen
+* Frühere Social-Post-Versionen bleiben kompakt, bis Sie sie erweitern
+* In der Kampagnenvorschau wird der Name Ihrer Markenidentität konsistent angezeigt
+* Durch den Wechsel der Organisation bleibt dieselbe Anwendungsversion erhalten
+
+**Veröffentlichungsdatum: 10. November 2026**
+
+* Optimieren Sie vor der Anwendung die vorgeschlagenen E-Mail-Betreffzeilen, Preheader und Textkörper.
+* Wechseln zwischen Vorschlägen ohne Verlust der Entwurfsänderungen
+* Leere Vorschläge können den vorhandenen E-Mail-Inhalt nicht ersetzen
+* Vorgeschlagene Themen und Preheader bleiben auf einer einzigen Zeile
+* E-Mail-Textvorschläge behalten Zeilenumbrüche und literalen Text bei
+* Die Steuerelemente zur E-Mail-Bearbeitung bleiben beim Ändern der Größe oder erneuten Öffnen der Vorschau ausgerichtet
+* E-Mail-Aktionsmenüs werden geöffnet, ohne dass sie unerwartet verschoben oder umgebrochen werden
+* In den neuen Campaign-Pinnwänden werden vorhandene Assets eingeführt, bevor eingehende Aktualisierungen hervorgehoben werden.
+* Unterhaltungen für Mobilgeräte folgen den neuen Antworten, bis Sie wegscrollen
+* Zurück zur neuesten Nachricht aus dem früheren Gesprächsverlauf
+* Erneuter Nachrichtenversuch einmal, wenn ein Versand-Timeout die Verarbeitung verhindert hat
+* Öffnen Sie E-Mail-Vorlagen direkt in Tabellenzeilen oder auf einem Mobilgerät nach Namen
+* Vorlagentabellen werden auf dem Bildschirm angezeigt, wobei Aktionen in Reichweite bleiben
+* Fehler beim Laden der Vorlage erklären das Problem und wiederholen das Angebot
+* Gelöschte Vorlagen zeigen einen klaren Hinweis anstelle einer leeren Vorschau an
+* Vorschau von Social-Media-Entwürfen zeigt gespeicherte Markennamen und nicht zugeschnittene Logos an
+* Die Sprachauswahl in Campaign erkennt gespeicherte Einstellungen und Ihre Anwendungssprache
+* Das Setup schlägt Ihre Website über Ihre geschäftliche E-Mail vor.
+* Lokal vorbereitete Bildvorschauen können in Ihrem Browser angezeigt werden
+
+**Veröffentlichungsdatum: 9. November 2026**
+
+* Bearbeiten Sie Social-Media-Posts neben Ihrem Gespräch mit einer klaren Close-Aktion
+* Bearbeiten von kampagnenverknüpften Social-Media-Entwürfen vor dem Start der Kampagne
+* Durchsuchen von Post-Varianten ohne Ändern der Veröffentlichungsauswahl
+* Speichern von Social-Media-Bearbeitungen beenden, bevor Sie zu Chats wechseln oder die Vorschau schließen
+* Fehlgeschlagene Speichervorgänge: Die Bearbeitungen bleiben verfügbar, um es erneut zu versuchen
+* Schließen Sie den Social Editor mit Escape auf kleineren Bildschirmen
+* Einzelne soziale Entwürfe passen sich bequemer in Gespräche ein
+* Launch-Anleitung folgt Ihrer ausgewählten Sprache konsistenter
+* Steuerelemente für mobile Kampagnen bleiben während der Launch-Überprüfung aus dem Weg
+* Kehren Sie von den Campaign-Pinnwänden zu Ihrer ursprünglichen Seite und Registerkarte zurück
+* Kampagnenzusammenfassungen zeigen Zielgruppen ohne redundante Beispielbeschriftung an
+
+**Veröffentlichungsdatum: 8. November 2026**
+
+* Unverknüpfte Social-Media-Entwürfe direkt aus Konversationen und Kampagnen-Assets bearbeiten
+* Die Social-Media-Bearbeitung öffnet neben Gesprächen mit einer klaren Close-Aktion
+* Soziale Beschriftungen und Hashtags werden gespeichert, wenn Sie das Feld verlassen
+* Durchsuchen von Social-Media-Varianten ohne Ändern der für die Veröffentlichung ausgewählten
+* Ausstehende Social-Media-Bearbeitungen Speichern Sie fertig, bevor Sie den Editor verlassen
+* Bearbeiten Sie Workflow-verknüpfte Social-Media-Entwürfe, bevor Ihre Kampagne gestartet wird
+* Die Kampagnenvorschau behält die für die Veröffentlichung ausgewählten Social-Media-Varianten bei
+* Social-Media-Bildvorschauen passen sich bequemer an ihren verfügbaren Platz an
+* Einzelne Social-Media-Entwürfe verwenden eine kleinere Vorschau in Konversationen
+* Adobe Express-Ladevorgang abbrechen, ohne Ihren Platz zu verlieren
+* Social-Media-Varianten einer einzelnen Plattform zeigen keine unnötigen Kanal-Registerkarten mehr an
+* Siehe Details zu sozialen Followern gruppiert nach Konto und Plattform
+* Spätere Updates für Social-Media-Zielgruppen bleiben in Ihrer Konversation zusammen
+* Die Vorschau zum Laden von Social Media wird nur angezeigt, während Inhalte generiert werden
+* Vorschau zum Laden von Social Media bleibt auf kleineren Bildschirmen in einer Zeile
+* Verbinden fehlender sozialer Konten direkt aus Ihrer Konversation
+* Zulässige Instagram-Konten über Facebook-Anmeldung verbinden
+* Fehlende Instagram-Berechtigungen erklären, was beim erneuten Verbinden zulässig ist
+* Nach dem Verbinden von Social Media-Konten zur richtigen Konversation zurückkehren
+* Social-Media-Inhalte, Konten und Zeitpläne vor dem Launch gemeinsam überprüfen
+* Wählen Sie den sofortigen Start aus oder planen Sie Social-Media-Kampagnen für später
+* Beim Abbrechen von Zeitplanänderungen werden die zuvor gespeicherten Einstellungen beibehalten
+* Verbundene Social-Media-Konten bringen Sie direkt zur Überprüfung
+* Überprüfung starten wird geöffnet, ohne dass der Bildschirm zur Verbindungseinrichtung kurz blinkt.
+* Launch-Warnungen zeigen klare Gründe an, ohne dieselbe Nachricht zu wiederholen
+* Erfolgreiche Kampagnenstarts öffnen Insights automatisch
+* Campaign-Pinnwand direkt aus mobilen Unterhaltungen öffnen
+* Die Launch-Verfügbarkeit nutzt Ihren aktuellen Verbindungsspeicherort
+* Auswählen von Daten, Uhrzeiten und Zeitzonen direkt in Konversationen
+* Planungsanfragen erläutern, wann ein künftiges Datum erforderlich ist
+* Halten Sie, sofern verfügbar, eine Antwort an und sehen Sie sich den Status „Angehalten“ an
+* Erneut geöffnete Unterhaltungen behalten Hinweise auf gestoppte Antworten bei
+* Letzte Chats bleiben beim Wechsel zwischen Konversationen stabil
+* Das Öffnen einer Konversation bringt Sie zur neuesten Nachricht
+* Die Highlights des Kampagnenboards führen neue Kampagnen ein, ohne alte Arbeiten zu wiederholen.
+* Pinnwand-Highlights Pause, während mobiler Chat das Board abdeckt
+* Die Navigation auf Mobilgeräten zeigt den ausgewählten Bereich an
+* Wenn Sie eine Kampagne verlassen, kehren Sie an den Ausgangspunkt zurück
+* Der Header der Kampagnenideen passt besser auf Telefone
+* Dateien mit bis zu 12 MB an Kampagnenunterhaltungen anhängen
+* E-Mail-Vorschauen und gespeicherte Designs behalten ihren ursprünglichen Hintergrund
+* Die Steuerelemente zur E-Mail-Formatierung bleiben beim Scrollen und Ändern der Größe ausgerichtet
+* Fortsetzen der Arbeit während der Verarbeitung von Unterdrückungskontaktimporten
+* Vor dem Hochladen der ersten 3.000 Zeilen wird nach übergroßen Kontaktimporten gefragt
+* Unterdrückte Kontakte aktualisieren, ohne einen unsicheren Import erneut zu übermitteln
+* Das Domain-Setup speichert die Einträge, wenn Sie das Hinzufügen der DNS-Einträge bestätigen
+* DNS-Einträge als registrierungsfreundliche Textdatei herunterladen
+* Absender-Setup verhindert doppelte E-Mail-Adressen über Domains hinweg.
+* Wechseln von Organisationen aus Ihrem Profil im eigenständigen Modus
+* Benennen Sie neue Arbeitsbereiche und benennen Sie sie um, wenn Pläne geändert werden
+* Die Workspace-Erstellung zeigt den Fortschritt an und benachrichtigt Sie, wenn Sie bereit sind
+* Finden Sie geeignete Organisationsmitglieder, wenn Sie Teammitglieder zu Arbeitsbereichen hinzufügen
+* Team Management zeigt Elementnamen anstelle von Kontokennungen an
+* Workspace-Formulare senden mit der Eingabetaste und zeigen klarere leere Ergebnisse an
+* Nur von der Anwendung unterstützte Sprachen auswählen
+* Insights-Daten und -Zeiten entsprechen Ihrer ausgewählten Sprache
+* Insights-Diagramme verfügen über klarere Beschriftungen, QuickInfos und Kampagnenstatus
+* Nutzungsindikatoren werden in Chat, Einstellungen und Launch-Überprüfung konsistent angezeigt
+* Fehler erklären, was passiert ist, und bieten klarere Wiederherstellungsaktionen
+* Wiederherstellen einer abgelaufenen Sitzung ohne Verlust der Originalseite
+* Die Testverwaltung zeigt an, wann Benutzer ihr Einverständnis akzeptiert haben
+* Qualifikationen: Leere Status verwenden aktuelle Coworker for Teams-Formulierungen
 
 **Veröffentlichungsdatum: 3. November 2026**
 
@@ -163,7 +324,7 @@ Die Versionen von Coworker for Teams basieren auf einem kontinuierlichen Bereits
 * Konversationen bei normaler Navigation mit der neuesten Nachricht öffnen
 * Kehren Sie zum vorherigen Bildschirm mit verbesserter Navigation zurück
 * Siehe Konversationsnamen im Chat-Header der Kampagnenboards
-* Verwenden von Campaign-Boards, Editoren und Chat auf kleineren Bildschirmen
+* Verwenden von Kampagnenboards, Editoren und Chat auf kleineren Bildschirmen
 * Starten Sie einen neuen Chat, ohne das vorherige Gespräch zu übernehmen
 * Früher nach dem Versand neue Unterhaltungen im Verlauf suchen
 * Der Chat speichert Zeilenumbrüche und macht Webadressen klickbar
@@ -265,7 +426,7 @@ Die Versionen von Coworker for Teams basieren auf einem kontinuierlichen Bereits
 **Veröffentlichungsdatum: 25. August 2026**
 
 * Wenn Sie sich auf einer Browser-Registerkarte anmelden, werden jetzt die anderen automatisch synchronisiert, was Kontoverwechslungen zwischen Registerkarten behebt
-* Wenn Sie auf „Jetzt erstellen“ klicken, wird Ihr Plan zuverlässig vorwärts verschoben, anstatt ihn gelegentlich neu zu generieren
+* Durch Klicken auf „Jetzt erstellen“ wird der Plan zuverlässig vorwärts verschoben, anstatt ihn gelegentlich neu zu generieren
 * Workflow-Diagramme im Chat zeigen mehr von der Arbeitsfläche an, sodass die Zoom-Steuerelemente die Schritte nicht mehr abdecken
 * Die Registerkarten mit den Kampagnendetails haben ein aktualisiertes, konsistenteres Erscheinungsbild
 * Das Speichern oder Entfernen einer Versand-Domain in Domains und Absender ist jetzt schneller und zuverlässiger
@@ -307,7 +468,7 @@ Die Versionen von Coworker for Teams basieren auf einem kontinuierlichen Bereits
 * Die Ansicht des Kampagnenbestands bleibt jetzt so, wie Sie sie verlassen haben
 * Ausführungsfilter neu anordnen und aus einer Kalenderauswahl in einen Datumsbereich springen
 * Vorschau von Zielgruppendetails auch auf schreibgeschützten Zielgruppenkarten
-* Der Onboarding-Bildschirm für Testflüsse blinkt nicht mehr und es tritt kein Problem mit der Anmeldungsverzögerung auf.
+* Der Onboarding-Bildschirm für Testflüsse blinkt nicht mehr und es tritt kein Problem mit der Anmeldungszeit auf
 * Der Größenänderungsgriff der Chat-Leiste blockiert die Bildlaufleiste der Nachrichtenliste nicht mehr.
 * Die Erstellung eines Brand Kit zeigt jetzt den wahren Grund für das Fehlschlagen des Speichervorgangs an
 
