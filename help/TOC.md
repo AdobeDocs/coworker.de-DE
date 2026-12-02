@@ -6,10 +6,10 @@ description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie I
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 4c82db341547bf3009009a3fea4a88e294ce6c24
+source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 22%
+source-wordcount: '411'
+ht-degree: 21%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -19,10 +19,11 @@ ht-degree: 22%
 - Administration {#administration}
   - [Zugriffssteuerung für Kollegen](./administration/access-control.md)
   - [Audit-Mitarbeiter-Ereignisse](./administration/audit.md)
+  - {hide-from-toc}[Credits für Kollegen verwalten](./administration/manage-credits.md)
 - Kollege-Chat {#chat}
   - [Über den Coworker Chat](./chat/overview.md)
   - [Erste Schritte mit dem Kollegen-Chat](./chat/ui-guide.md)
-  - {hide-from-toc}[Coworker Chat im Playground](./playground-coworker-chat.md)
+  - {hide-from-toc}[Coworker Chat auf dem Playground](./playground-coworker-chat.md)
   - Workflows {#use-cases}
     - [Chat-Workflows für Kollegen](./chat/use-cases/workflows.md)
     - Data Insights {#data-insights}
@@ -45,15 +46,15 @@ ht-degree: 22%
       - Zielgruppen- und Segmentanalyse {#audience-and-segment-analysis}
         - [Übersicht](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - Geschäftsergebnis {#business-performance}
-        - [Übersicht](./chat/use-cases/data-insights/business-performance.md)
+        - [Überblick](./chat/use-cases/data-insights/business-performance.md)
         - [Trends und Grundursachen untersuchen](./chat/use-cases/data-insights/root-cause-analysis.md)
       - Content-Performance {#content-performance}
         - [Übersicht](./chat/use-cases/data-insights/content-performance.md)
         - [Fragen zu Inhalten stellen](./chat/use-cases/data-insights/ask-content-questions.md)
       - Marketing-Messung und -Attribution {#marketing-measurement-and-attribution}
-        - [Übersicht](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
+        - [Überblick](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
     - Daten-Onboarding {#data-onboarding}
-      - {hide-from-toc}[Onboarding von Daten mit Kollegen](./agents/data-onboarding-skill.md)
+      - {hide-from-toc}[Daten mit Kollegen integrieren](./agents/data-onboarding-skill.md)
     - Daten-Management {#data-management}
       - [Verwalten der Data Lake-Aufbewahrung](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Zielgruppen {#audiences}
@@ -93,7 +94,7 @@ ht-degree: 22%
   - [Anpassungen - Übersicht](./customizations/overview.md)
   - Skills {#skills}
     - [Was sind Fähigkeiten?](./customizations/skills/what-are-skills.md)
-    - [Erstellen Ihrer ersten Kenntnisse](./customizations/skills/create-your-first-skill.md)
+    - [Erste Kenntnisse erstellen](./customizations/skills/create-your-first-skill.md)
     - [Erstellen und Ausführen einer Quality Gate-Qualifikation](./customizations/skills/run-a-quality-gate-skill.md)
     - [Kenntnisse verwalten und iterieren](./customizations/skills/manage-and-iterate-on-skills.md)
   - Integrationen {#integrations}
@@ -104,21 +105,21 @@ ht-degree: 22%
     - [Verwalten von Plug-ins für Ihre Organisation](./customizations/plugins/manage-plugins-for-your-org.md)
   - Externe Anschlüsse {#external-connectors}
     - {hide-from-toc}[Amazon-Anzeigen](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[Databricks Genie](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[Databricks-Genie](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google Ads](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Google Cloud Storage](./customizations/external-connectors/google-cloud-storage.md)
-    - {hide-from-toc}[Infobip Observe](./customizations/external-connectors/infobip-observe.md)
-    - {hide-from-toc}[Jira / Atlassian Rovo](./customizations/external-connectors/jira-atlassian-rovo.md)
+    - {hide-from-toc}[InfoIP-Observe](./customizations/external-connectors/infobip-observe.md)
+    - {hide-from-toc}[Jira/Atlassian Rovo](./customizations/external-connectors/jira-atlassian-rovo.md)
     - {hide-from-toc}[Meta-Anzeigen](./customizations/external-connectors/meta-ads.md)
     - {hide-from-toc}[Microsoft Work IQ](./customizations/external-connectors/microsoft-work-iq.md)
     - {hide-from-toc}[RainFocus](./customizations/external-connectors/rainfocus.md)
     - {hide-from-toc}[Slack](./customizations/external-connectors/slack.md)
-    - {hide-from-toc}[Snowflake Cortex AI](./customizations/external-connectors/snowflake.md)
-  - Speicher {#memory}
+    - {hide-from-toc}[Snowflake Cortex-KI](./customizations/external-connectors/snowflake.md)
+  - Gedächtnis {#memory}
     - [Was ist Speicher?](./customizations/memory/what-is-memory.md)
 - Mitarbeiter für Teams {#coworker-for-teams}
-  - [Übersicht](./coworker-for-teams/overview.md)
+  - [Überblick](./coworker-for-teams/overview.md)
   - [Erstellen einer E-Mail-Kampagne](./coworker-for-teams/create-an-email-campaign.md)
   - [Starten und Verwalten einer Kampagne](./coworker-for-teams/launch-manage-campaign.md)
   - [Anwendungsszenarien](./coworker-for-teams/use-cases.md)
