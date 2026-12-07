@@ -3,13 +3,12 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: Erfahren Sie mehr über Adobe CX Enterprise Coworker, ein KI-gestütztes Team, das die Erlebnis- und Marketing-Workflows Ihres Unternehmens automatisiert.
 description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie Ihr Produktwissen und erhalten Sie operative Erkenntnisse mithilfe von KI in CX Enterprise.
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
-source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
+autotag-review: '2026-12-07T23:10:33.149Z'
+source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '418'
 ht-degree: 21%
 ---
 
@@ -62,6 +61,7 @@ ht-degree: 21%
       - [Plattformintegrität bewerten und Zielgruppen erstellen](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [Von der Idee zur aktivierungsbereiten Zielgruppe](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [Warum ist meine Zielgruppe stark/schwach geworden?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [Erstellen und Validieren von Adobe Campaign v8-Zielgruppen](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Journeys {#journeys}
       - [Erstellen einer Journey in natürlicher Sprache](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [Erstellen einer Journey aus einem Bild](./chat/use-cases/journeys/create-journey-from-image.md)
