@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Geben Sie die Präferenz an, die Coworker beibehalten soll, anstatt davon auszug
 1. Überprüfen Sie die Bestätigungskarte oder Benachrichtigung im Chat, wenn ein Mitarbeiter einen Speicher speichert, aktualisiert oder entfernt.
 
 Ein Mitarbeiter prüft vor dem Speichern, ob eine angeforderte Voreinstellung gültig ist.
-
-## Nicht unterstützter Speicherinhalt {#unsupported-memory-content}
-
-Eine explizite Anfrage erweitert nicht, was der Speicher unterstützt. Der folgende Inhalt fällt nicht in den Speicherbereich dieser Version:
-
-| Inhalte | Beispiel |
-| --- | --- |
-| Geschäftsregeln oder Logik | Eine geschäftliche Definition von Abwanderung als 90 Tage Inaktivität. |
-| Glossar- oder Terminologiezuordnungen | Eine Zuordnung von Online-Bestellungen zu einer bestimmten Analytics-Metrik. |
-| Wiederverwendbare Workflows oder Verfahren | Ein ständiges Verfahren zur Vorbereitung und Veröffentlichung eines Kampagnenberichts. |
-
-Funktionierende Standardeinstellungen von der Bedeutung des Unternehmens trennen. Eine standardmäßige Datenansicht gibt an, wo Sie normalerweise arbeiten. Es definiert keine Metrik, Berechnung oder Terminologiezuordnung.
 
 ## Gespeicherte Voreinstellungen in Unterhaltungen {#saved-preferences-in-conversations}
 
