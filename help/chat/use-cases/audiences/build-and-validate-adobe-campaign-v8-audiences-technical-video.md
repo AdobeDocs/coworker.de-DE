@@ -23,4 +23,4 @@ ht-degree: 0%
 
 Erfahren Sie, wie Sie in Adobe Campaign v8 mithilfe von CX Enterprise Coworker aus einer Kampagnenbeschreibung eine Zielgruppe mit Transaktionsabbruch machen können. In diesem Video erfahren Sie, wie Sie Zielgruppenbestimmungsregeln verfeinern, Ergebnisse mit Profilbeispielen und Bedingungsaufschlüsselungen validieren, dann die Erstellung von Audiences genehmigen und den generierten Workflow in Campaign überprüfen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509281/?captions=ger&learn=on)
