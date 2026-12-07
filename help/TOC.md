@@ -6,7 +6,8 @@ description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie I
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
+dummy: true
+source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 21%
@@ -46,13 +47,13 @@ ht-degree: 21%
       - Zielgruppen- und Segmentanalyse {#audience-and-segment-analysis}
         - [Übersicht](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - Geschäftsergebnis {#business-performance}
-        - [Überblick](./chat/use-cases/data-insights/business-performance.md)
+        - [Übersicht](./chat/use-cases/data-insights/business-performance.md)
         - [Trends und Grundursachen untersuchen](./chat/use-cases/data-insights/root-cause-analysis.md)
       - Content-Performance {#content-performance}
         - [Übersicht](./chat/use-cases/data-insights/content-performance.md)
         - [Fragen zu Inhalten stellen](./chat/use-cases/data-insights/ask-content-questions.md)
       - Marketing-Messung und -Attribution {#marketing-measurement-and-attribution}
-        - [Überblick](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
+        - [Übersicht](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
     - Daten-Onboarding {#data-onboarding}
       - {hide-from-toc}[Daten mit Kollegen integrieren](./agents/data-onboarding-skill.md)
     - Daten-Management {#data-management}
@@ -119,7 +120,7 @@ ht-degree: 21%
   - Gedächtnis {#memory}
     - [Was ist Speicher?](./customizations/memory/what-is-memory.md)
 - Mitarbeiter für Teams {#coworker-for-teams}
-  - [Überblick](./coworker-for-teams/overview.md)
+  - [Übersicht](./coworker-for-teams/overview.md)
   - [Erstellen einer E-Mail-Kampagne](./coworker-for-teams/create-an-email-campaign.md)
   - [Starten und Verwalten einer Kampagne](./coworker-for-teams/launch-manage-campaign.md)
   - [Anwendungsszenarien](./coworker-for-teams/use-cases.md)
