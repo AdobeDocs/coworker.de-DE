@@ -83,7 +83,7 @@ Auf dieser Seite finden Sie neue und wesentlich aktualisierte Inhalte in der Dok
 
 * Neu: [Kanalübergreifende Journey erstellen, simulieren und analysieren](../chat/use-cases/journeys/create-simulate-and-analyze-a-cross-channel-journey-with-cx-enterprise-coworker.md)
 * Neu: [Übersicht über die Journey-Analyse](../chat/use-cases/data-insights/journey-analysis.md)
-* Neu: Übersicht über die Zielgruppen- und Segmentanalyse [](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
+* Neu: Übersicht über die Zielgruppen- und Segmentanalyse [&#128279;](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
 * Neu: [Übersicht über die Unternehmensleistung](../chat/use-cases/data-insights/business-performance.md)
 * Neu: [Übersicht über die Inhaltsleistung](../chat/use-cases/data-insights/content-performance.md)
 * Neu: [Übersicht über Marketing-Messungen und -Attributionen](../chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
