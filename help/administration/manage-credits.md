@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1321'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,58 @@ Grenzwerte sind standardmäßig deaktiviert. Bis zum Festlegen eines Limits änd
 1. Öffnen Sie das Profilmenü und wählen Sie **[!UICONTROL Admin-Einstellungen]** aus.
 1. Select **[!UICONTROL Guthaben]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   Die Seite **[!UICONTROL Guthaben]** wird mit zwei Registerkarten geöffnet: **[!UICONTROL Übersicht]** und **[!UICONTROL Kreditnutzung]**.
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Kreditnutzung anzeigen {#view-credit-usage}
 
 Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und für jeden Benutzer zu überwachen. Nutzungsdaten werden innerhalb von vier Stunden aktualisiert, sodass die neueste Aktivität möglicherweise noch nicht angezeigt wird.
 
-1. Offene Kreditverwaltung. Anweisungen finden Sie unter [Kreditverwaltung öffnen](#open-credit-management).
-1. Überprüfen Sie die Zusammenfassung der Organisation, die Folgendes enthält:
+1. [Kreditverwaltung öffnen](#open-credit-management).
 
-   * **[!UICONTROL Lizenziert]:** Die in Ihrem Vertrag enthaltenen Credits.
-   * **[!UICONTROL Genutzt]:** Die von Ihrem Unternehmen verwendeten Kollege-Credits.
-   * **[!UICONTROL Verfügbar]:** Die verbleibenden Credits (lizenziert minus verbraucht).
-   * **[!UICONTROL Nutzung %]:** Der Anteil der von Ihnen verwendeten lizenzierten Credits.
-   * **Vertragslaufzeit:** Das Start- und Enddatum Ihres Vertrags.
+   ![Seite „Guthaben“ mit Informationen zur Vertragsnutzung, zur Nutzung für den ausgewählten Zeitraum und zu Nutzungsdiagrammen.](./assets/credits-overview.png)
+
+1. Select die Registerkarte **[!UICONTROL Übersicht]**.
+1. Select : ein Gruppierungstyp aus dem ersten Dropdown-Menü, z. B. **[!UICONTROL Monat]**.
+1. Verwenden Sie die Pfeile oder das zweite Dropdown-Menü, um einen Punkt zu Select.
+
+   Alle Daten werden in UTC angegeben. Auf der Seite wird das Datum angezeigt, an dem die Daten durchlaufen werden.
+
+1. Überprüfen Sie **[!UICONTROL Vertragsnutzung]**, die Ihre Nutzung für die gesamte Vertragslaufzeit anzeigt.
+
+   * Eine Fortschrittsleiste zeigt die Guthaben an, die von Ihren gesamten Vertragskrediten verwendet wurden, z. B. 3.297 von 40.000 verwendeten Credits (8 %), und die verbleibenden Credits.
+   * Ein Statusindikator zeigt an, ob Sie sich innerhalb Ihres Limits befinden, z. B. **[!UICONTROL innerhalb des Limits]**.
+   * Die Datenquelle (**[!UICONTROL Lizenznutzung]**) und das Datum und die Uhrzeit der letzten Aktualisierung werden unter der Fortschrittsleiste angezeigt.
+
+1. Überprüfen Sie die Zusammenfassungskarten für den ausgewählten Zeitraum.
+
+   * **[!UICONTROL Gutschriften aus Verträgen]** zeigt die in Ihrem Vertrag enthaltenen Gutschriften mit dem Start- und Enddatum der Vertragslaufzeit an.
+   * **[!UICONTROL Verwendet]** zeigt die im ausgewählten Zeitraum verwendeten Credits mit einem Vergleich zum vorherigen Zeitraum an.
+   * **[!UICONTROL Rest]** zeigt die Guthaben an, die in Ihrem Vertrag verbleiben, einschließlich der täglichen durchschnittlichen Nutzung für den ausgewählten Zeitraum.
 
    Am Jahrestag des Lizenzstartdatums zurückgesetzte verbrauchte Gutschriften. Nicht verwendete Guthaben werden nicht übertragen.
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. Sehen Sie sich die Nutzungsdiagramme an.
 
-1. Überprüfen Sie die Kreditnutzung im Zeitverlauf. Wechseln Sie zwischen der monatlichen und der kumulativen Ansicht und wählen Sie einen Zeitraum von 3, 6 oder 12 Monaten oder einen benutzerdefinierten Bereich. Die kumulative Ansicht zeigt eine Zeile für lizenzierte Gutschriften an, sodass Sie sehen können, ob Sie auf dem richtigen Weg für Ihren Vertrag sind.
+   * **[!UICONTROL Kumulative Nutzung]** zeigt die laufenden Gesamtkredite an, die im ausgewählten Zeitraum verwendet wurden.
+   * **[!UICONTROL Tägliche Nutzung]**: Zeigt die Guthaben an, die jeden Tag im ausgewählten Zeitraum verwendet werden. Eine gestrichelte Linie zeigt den täglichen Durchschnitt an.
+   * **[!UICONTROL Monatssummen]** zeigen die Guthaben an, die in jedem Monat der Vertragslaufzeit verwendet werden. Select einen Monat, um es anzuzeigen. Der erste Monat kann nur einen Teil des Monats abdecken, wenn die Vertragslaufzeit zum Teil mitläuft.
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Überprüfen Sie die Tabelle der Benutzer, um zu sehen, wie viele Credits jeder Benutzer in diesem Monat verwendet hat, ihr Limit und den Prozentsatz ihres Limits. Sie können die Tabelle durchsuchen, sortieren, filtern und als CSV-Datei exportieren. Die Tabelle zeigt, wann die Daten zuletzt aktualisiert wurden.
+1. Die Registerkarte **[!UICONTROL Kreditnutzung]** in Select.
+1. Überprüfen Sie die Benutzertabelle.
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   Die Tabelle zeigt, wie viele Credits jeder Benutzer in diesem Monat verwendet hat, ihr Limit und den Prozentsatz ihres Limits. Sie können die Tabelle durchsuchen, sortieren, filtern und als CSV-Datei exportieren. Die Tabelle zeigt, wann die Daten zuletzt aktualisiert wurden.
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+Um zu den Limiteinstellungen zu wechseln, wählen Sie **[!UICONTROL Limits verwalten]** auf der Registerkarte **[!UICONTROL Übersicht]** aus.
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -107,8 +129,12 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Select - ein oder mehrere Benutzer. Wenn Ihr Unternehmen viele Benutzer hat, verwenden Sie die Suche oder Filter, um sie zu finden.
-1. Select **[!UICONTROL Legen Sie ein Limit fest]** und wählen Sie dann eine der folgenden Optionen:
+1. Select - ein oder mehrere Benutzer.
+
+   Wenn Ihr Unternehmen viele Benutzer hat, verwenden Sie die Suche oder Filter, um sie zu finden.
+
+1. Select **[!UICONTROL Limit festlegen]**.
+1. Wählen Sie eine der folgenden Optionen aus.
 
    * **[!UICONTROL Empfohlenes Limit]:** Ein Mitarbeiter berechnet ein monatliches Limit für jede Benutzerin und jeden Benutzer. Weitere Informationen finden Sie unter [Berechnung des vorgeschlagenen Grenzwerts](#suggested-limit).
    * **[!UICONTROL Benutzerdefiniertes Limit]:** Geben Sie die Anzahl der Credits ein, die die ausgewählten Benutzer jeden Monat ausgeben können. Geben Sie beispielsweise 100 ein, um 50 ausgewählte Benutzer auf 100 Credits pro Monat zu begrenzen. Geben Sie 0 ein, damit ein Benutzer einen Kollegen öffnen kann, ihn jedoch daran hindert, Eingabeaufforderungen zu senden.
@@ -119,7 +145,7 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
 1. Überprüfen Sie die Zusammenfassung Ihrer Auswahl.
 1. Wählen Sie **[!UICONTROL Anwenden]** aus.
 
-   Die Benutzerliste zeigt das monatliche Limit für jeden ausgewählten Benutzer an. Neue Benutzer erhalten das Standardlimit von ihrer ersten Verwendung, falls Sie eines festlegen.
+   Die Benutzerliste zeigt jetzt für jeden ausgewählten Benutzer das monatliche Limit an. Neue Benutzer erhalten das Standardlimit von ihrer ersten Verwendung, falls Sie eines festlegen.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
