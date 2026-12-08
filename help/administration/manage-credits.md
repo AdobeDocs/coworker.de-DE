@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -73,7 +73,7 @@ Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und fü
 
    ![Seite „Guthaben“ mit Informationen zur Vertragsnutzung, zur Nutzung für den ausgewählten Zeitraum und zu Nutzungsdiagrammen.](./assets/credits-overview.png)
 
-1. Select die Registerkarte **[!UICONTROL Übersicht]**.
+1. Klicken Sie auf **[!UICONTROL Übersicht]**.
 1. Select : ein Gruppierungstyp aus dem ersten Dropdown-Menü, z. B. **[!UICONTROL Monat]**.
 1. Verwenden Sie die Pfeile oder das zweite Dropdown-Menü, um einen Punkt zu Select.
 
@@ -101,12 +101,20 @@ Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und fü
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Die Registerkarte **[!UICONTROL Kreditnutzung]** in Select.
+1. Klicken Sie auf **[!UICONTROL Kreditnutzung]**.
 1. Überprüfen Sie die Benutzertabelle.
 
-   Die Tabelle zeigt, wie viele Credits jeder Benutzer in diesem Monat verwendet hat, ihr Limit und den Prozentsatz ihres Limits. Sie können die Tabelle durchsuchen, sortieren, filtern und als CSV-Datei exportieren. Die Tabelle zeigt, wann die Daten zuletzt aktualisiert wurden.
+   Auf der Seite werden das Datum, an dem die Nutzung zurückgesetzt wird, sowie das Datum und die Uhrzeit der letzten Aktualisierung der Beschränkungen angezeigt. Die Tabelle enthält die folgenden Spalten.
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL Benutzer]** zeigt den Namen und die E-Mail-Adresse jedes Benutzers an. Klicken Sie auf die Spaltenüberschrift, um die Tabelle zu sortieren.
+   * **[!UICONTROL Guthaben in diesem Monat]** Zeigt die Guthaben an, die der Benutzer in diesem Monat verwendet hat.
+   * **[!UICONTROL Monatliches Limit]** zeigt das Limit des Benutzers an, oder **[!UICONTROL Kein Limit]**, wenn der Benutzer befreit ist.
+   * **[!UICONTROL % des Limits]** zeigt den Prozentsatz des Limits an, das der Benutzer verwendet hat, mit einer Fortschrittsleiste.
+   * **[!UICONTROL Status]** zeigt an, ob der Benutzer **[!UICONTROL aktiv]**, **[!UICONTROL inaktiv]** ist oder das Limit (**[!UICONTROL Limit erreicht]**) erreicht hat.
+
+   Ein Zähler über der Tabelle zeigt an, wie viele Benutzer aufgelistet sind, z. B. 50 von 126. Um einen Benutzer zu finden, geben Sie in **[!UICONTROL Suchen]** einen Namen oder eine E-Mail-Adresse ein.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ Um zu den Limiteinstellungen zu wechseln, wählen Sie **[!UICONTROL Limits verwa
 
 ## Monatliche Kreditlimits festlegen {#set-credit-limits}
 
-Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben jeder Benutzer ausgeben kann. Sie können Beschränkungen für einen Benutzer, eine Auswahl von Benutzern oder alle aufgelisteten festlegen. Die Limits werden zu Beginn jedes Kalendermonats (UTC) unabhängig von der Vertragslaufzeit zurückgesetzt.
+Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben jeder Benutzer ausgeben kann. Sie können Beschränkungen für einen Benutzer, eine Auswahl von Benutzern oder alle Benutzer festlegen. Die Limits werden zu Beginn jedes Kalendermonats (UTC) unabhängig von der Vertragslaufzeit zurückgesetzt. Die Registerkarte **[!UICONTROL Kreditnutzung]** zeigt das Datum des nächsten Zurücksetzens an.
 
-1. Offene Kreditverwaltung. Anweisungen finden Sie unter [Kreditverwaltung öffnen](#open-credit-management).
-1. Öffnen Sie die Benutzerliste.
+1. [Kreditverwaltung öffnen](#open-credit-management).
+1. Klicken Sie auf **[!UICONTROL Kreditnutzung]**.
 
-   Die Liste enthält Benutzende und technische (Service-)Konten, die Zugriff auf Kollegen haben. Benutzende, die von der Zusammenarbeit blockiert werden, sind nicht berechtigt und erhalten keine Credits.
+   ![Registerkarte „Kreditverwendung“ mit der Benutzertabelle und den monatlichen Limits sowie der Schaltfläche „Limit für alle Benutzer festlegen“.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   In der folgenden Tabelle sind Benutzer und technische (Service-)Konten aufgeführt, die Zugriff auf einen Mitarbeiter haben. Benutzende, die von der Zusammenarbeit blockiert werden, sind nicht berechtigt und erhalten keine Credits.
 
-1. Select - ein oder mehrere Benutzer.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   Wenn Ihr Unternehmen viele Benutzer hat, verwenden Sie die Suche oder Filter, um sie zu finden.
+1. Select fordert die Benutzer auf, ein Limit für festzulegen.
 
-1. Select **[!UICONTROL Limit festlegen]**.
+   * Um einen Benutzer auszuwählen, klicken Sie auf das Bearbeitungssymbol in der Zeile für den Benutzer.
+   * Um mehrere Benutzer auszuwählen, aktivieren Sie das Kontrollkästchen neben jedem Benutzer und klicken dann auf **[!UICONTROL Limit festlegen]**. Um Benutzer zu finden, geben Sie in **[!UICONTROL Suchen]** einen Namen oder eine E-Mail-Adresse ein.
+   * Um alle Benutzer auszuwählen, klicken Sie auf **[!UICONTROL Limit für alle Benutzer festlegen]**.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. Wählen Sie eine der folgenden Optionen aus.
 
    * **[!UICONTROL Empfohlenes Limit]:** Ein Mitarbeiter berechnet ein monatliches Limit für jede Benutzerin und jeden Benutzer. Weitere Informationen finden Sie unter [Berechnung des vorgeschlagenen Grenzwerts](#suggested-limit).
