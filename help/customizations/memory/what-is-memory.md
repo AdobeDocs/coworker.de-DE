@@ -1,145 +1,82 @@
 ---
-title: Arbeitsspeicher der Mitarbeiter - KI personalisieren für produktivere Workflows
-description: Erfahren Sie, wie der Coworker CX-Speicher bei der Personalisierung von KI-Interaktionen hilft, indem Voreinstellungen, Arbeitsstile und Berichtsstandardwerte über Konversationen hinweg gespeichert werden.
+title: Arbeitsspeicher
+description: Erfahren Sie mehr über unterstützte Voreinstellungen im Arbeitsspeicher und deren Verwendung in allen Konversationen. Erfahren Sie mehr über Arbeitsstandards, Antwortstile und Speicherbereichsgrenzen.
 role: User, Developer
 level: Beginner, Intermediate
-doc-type: Feature Video
-duration: 201
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: dbee38135a5491fd21b65fdbb70ba60d949d7560
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 1%
+source-wordcount: '586'
+ht-degree: 0%
 ---
 
-# Arbeitsspeicher [!DNL Coworker]: KI für produktivere Workflows personalisieren
+# Arbeitsspeicher im Kollegen
 
-[!DNL Coworker] Gedächtnis hilft, konsistentere, effizientere und personalisiertere Interaktionen zu schaffen, indem es sich an die Voreinstellungen, Korrekturen und Arbeitsstile erinnert, die für Ihre Arbeit am wichtigsten sind.
+Verwenden Sie den Speicher in Adobe CX Enterprise Coworker, um unterstützte berufliche Voreinstellungen und Arbeitsstandards in allen Konversationen zu speichern. Bitten Sie den Mitarbeiter explizit, sich eine Voreinstellung zu merken, damit Sie sie nicht wiederholen müssen.
 
-Anstatt dieselben Anweisungen jedes Mal zu wiederholen, wenn Sie ein neues Gespräch beginnen, ermöglicht der Arbeitsspeicher es Mitarbeitern, ausgewählte Informationen sitzungsübergreifend weiterzugeben und so schnellere und relevantere Antworten zu liefern.
+Der Kollege wendet gespeicherte Voreinstellungen automatisch an, wenn sie für ein späteres Gespräch relevant sind. Es erzeugt nicht automatisch Erinnerungen aus abgeleiteten Gewohnheiten oder gewöhnlichen Gesprächen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503673/?captions=ger&learn=on&enablevpops)
+<!-- Publication review: Target release is December 16, 2026, for all Coworker customers. Coordinate publication with the release. Capacity limits remain unconfirmed. -->
 
-## Grundlegendes zum Speicher
+## Unterstützte Voreinstellungen {#understanding-memory}
 
-Der Speicher ist so konzipiert, dass nützliche Informationen über Konversationen hinweg gespeichert werden, einschließlich:
+Speichern Sie die Voreinstellungen in diesen vier Gruppen. In jedem Beispiel wird explizit eine Voreinstellung für die zukünftige Verwendung angefordert.
 
-- Bevorzugte Antwortformate
-- Arbeitsstile und Kommunikationsvoreinstellungen
-- Geschäftsterminologie
-- Beruflicher Kontext
-- Standardeinstellungen für Berichte und Analysen
-- Zeitzoneneinstellungen
+| Präferenzgruppe | Unterstützte Inhalte | Beispielanfrage |
+| --- | --- | --- |
+| Rolle und Identität | Berufliche Funktion, Berufsbezeichnung, Team oder bevorzugter Name. | Denk daran, dass ich Marketing-Strategin bin. |
+| Arbeitskontext/Standardeinstellungen | Standardarbeitsbereich, Sandbox, Datensatz, Datenansicht, Report Suite, Umgebung oder Zeitzone sowie Reporting-Voreinstellungen. | Denken Sie daran, dass meine Standardzeitzone „America/Denver“ ist. |
+| Antwort/Interaktionsstil | Ton, Kürze, Erläuterungsdetails oder Antwortstruktur. | Geben Sie mir immer einen kurzen Überblick vor der detaillierten Erläuterung. |
+| Ausgabe- und Artefaktformatierung | Bevorzugtes Versandformat, z. B. Tabelle, Diagramm oder Datei. | Denke daran, dass ich Ergebnisse in einer Tabelle bevorzuge. |
 
-Wenn Sie z. B. konsequent präzise Aufzählungsantworten bevorzugen oder eine bestimmte Terminologie für Geschäftsobjekte verwenden, können sich Mitarbeiter diese Voreinstellungen merken und sie automatisch in zukünftigen Konversationen anwenden.
+Rolle und Identität umfassen den beruflichen Kontext, nicht unbeschränkte persönliche Informationen.
 
-## Speicher vs. Konversationsverlauf
+## Voreinstellung speichern {#storing-preferences-in-memory}
 
-Gedächtnis und Gesprächsverlauf dienen unterschiedlichen Zwecken.
+Geben Sie die Präferenz an, die Coworker beibehalten soll, anstatt davon auszugehen, dass es aus einem übergebenen Kommentar lernen wird.
 
-### Konversationsverlauf
+1. Bitten Sie den Kollegen, sich eine unterstützte Voreinstellung zu merken, z. B. Ihre Standard-Sandbox oder Ihr bevorzugtes Ausgabeformat.
+1. Überprüfen Sie die Bestätigungskarte oder Benachrichtigung im Chat, wenn ein Mitarbeiter einen Speicher speichert, aktualisiert oder entfernt.
 
-Der Konversationsverlauf ermöglicht Folgendes:
+Ein Mitarbeiter prüft vor dem Speichern, ob eine angeforderte Voreinstellung gültig ist.
 
-- Zu vorherigen Chats zurückkehren
-- Frühere Diskussionen überprüfen
-- Verweise auf frühere Interaktionen
+## Gespeicherte Voreinstellungen in Unterhaltungen {#saved-preferences-in-conversations}
 
-### Speicher
+Der Kollege wendet gespeicherte Voreinstellungen an, wenn sie relevant sind. Nicht jede Präferenz wirkt sich auf jede Antwort aus.
 
-Der Arbeitsspeicher ermöglicht Kollegen Folgendes:
+Speichern Sie beispielsweise Ihre standardmäßige Datenansicht und Ihre Voreinstellungen für Tabellen. In einer späteren Analytics-Konversation kann ein Kollege diese Voreinstellungen verwenden, wenn er den Arbeitskontext auswählt und Ergebnisse präsentiert.
 
-- Ausgewählte Voreinstellungen beibehalten
-- Anwenden gespeicherter Korrekturen
-- Künftige Interaktionen personalisieren
-- Verbessern der Konsistenz über Sitzungen hinweg
+Dieses Beispiel behandelt das Standard- und Darstellungsformat der Datenansicht, keine gespeicherte Geschäftsberechnung oder Metrikdefinition.
 
-Das Gedächtnis ist eine Personalisierungsebene, nicht die Aufzeichnung jedes Gesprächs.
+Sie können auch Berichtsvoreinstellungen für Datensätze, Report Suites, Dimensionen und Filter anfordern. Ein Mitarbeiter bewertet, ob die angeforderten Voreinstellungen gültig sind. Diese Voreinstellungen erweitern den Speicherbereich nicht auf Geschäftsregeln oder Terminologiezuordnungen.
 
-## Arbeitsspeicher vs. Geschäftskontext
+## Verwalten von Erinnerungen {#managing-memory}
 
-Speicher sollte nicht mit Geschäftskontext verwechselt werden.
+Verwalten Sie Speicher auf Benutzerebene. Gehen Sie zu **[!UICONTROL Anpassungen]** > **[!UICONTROL Speicher]**, um gespeicherte Speicher anzuzeigen, zu löschen oder den Speicher zu deaktivieren.
 
-### Geschäftskontext
+Um eine gespeicherte Voreinstellung zu bearbeiten, bitten Sie Ihren Kollegen, sie im Chat zu aktualisieren. Denken Sie beispielsweise daran, dass Sie jetzt Tabellen anstelle von Diagrammen bevorzugen.
 
-Business Context ermöglicht die Zusammenarbeit mit organisatorischen Informationen wie:
+Überprüfen Sie die Bestätigungskarte oder Benachrichtigung im Chat, wenn ein Mitarbeiter einen Speicher aktualisiert oder entfernt.
 
-- Unternehmensdaten
-- Richtlinien
-- Governance-Frameworks
-- Verbundene Unternehmenssysteme
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
 
-### Speicher
+## Erinnerung und Gesprächsverlauf {#memory-vs-conversation-history}
 
-Der Speicher ist auf den einzelnen Benutzer und seine Vorlieben fokussiert.
+Verwenden Sie den Gesprächsverlauf, um zu einem vorherigen Chat zurückzukehren und zu überprüfen, was passiert ist. Verwende den Speicher, um ausgewählte Voreinstellungen in spätere Konversationen zu übertragen.
 
-Es hilft bei der Personalisierung von Interaktionen, ersetzt jedoch nicht die Datenquellen, Berechtigungen oder Governance-Steuerelemente der Organisation.
+Erinnerungen zeichnen nicht jedes Gespräch auf. Beim Speichern einer Voreinstellung wird nicht ein ganzer Bericht-, Analyse- oder Kampagnen-Workflow für die spätere Ausführung beibehalten.
 
-## Speichern von Voreinstellungen im Speicher
+## Arbeitsspeicher und Geschäftskontext {#memory-vs-business-context}
 
-Eine der einfachsten Möglichkeiten, Informationen zu speichern, besteht darin, sie während eines Gesprächs klar auszudrücken.
+Arbeitsspeicher für unterstützte Voreinstellungen und Standardeinstellungen verwenden. Geschäftskontext betrifft die gemeinsame organisatorische Bedeutung und nicht die Voreinstellungen für individuelle Reaktionen.
 
-Zu den Beispielen gehören:
+Der Arbeitsspeicher ersetzt keine organisatorischen Datenquellen, Berechtigungen oder Governance-Steuerelemente. Verwenden Sie sie nicht als organisatorische Wissensdatenbank.
 
-- Berufliche Aufgaben und Zuständigkeiten
-- Bevorzugter Kommunikationsstil
-- Reporting-Voreinstellungen
-- Zeitzoneninformationen
-- Häufig verwendete Terminologie
+## Speichergrenzen {#important-considerations}
 
-Ausdrücke wie „Denken Sie daran…“ ermöglicht es einem Kollegen, Voreinstellungen zu identifizieren, die für zukünftige Sitzungen beibehalten werden sollen.
+Speicher als Personalisierung behandeln, nicht als Aufzeichnungssystem. Verlassen Sie sich nicht auf diese als autoritative Quelle für Kundendaten, Kampagnenleistung, rechtliche Anforderungen oder Sicherheitsentscheidungen.
 
-## Praxisbeispiel: Leistungsberichte für Kampagnen
+Gespeicherte Speicher laufen nicht standardmäßig ab.
 
-In diesem Video wird gezeigt, wie der Speicher Reporting-Workflows mithilfe von Customer Journey Analytics optimieren kann.
-
-Im Beispiel:
-
-1. Ein Benutzer fordert einen Leistungsbericht für eine Kampagne an.
-2. Coworker identifiziert Datenquellen und Berichtskomponenten.
-3. Der Benutzer speichert bevorzugte Berichtseinstellungen im Speicher.
-4. Diese Voreinstellungen werden von Coworker in zukünftigen Analysen automatisch angewendet.
-
-Daher werden nachfolgende Berichte unter Verwendung der von den Benutzenden bevorzugten Dimensionen, Metriken und Annahmen zum Reporting bereitgestellt, ohne dass zusätzliche Anweisungen erforderlich sind.
-
-## Verwalten des Speichers
-
-Benutzer behalten die Kontrolle über die im Speicher gespeicherten Informationen.
-
-Innerhalb von **Anpassungen > Speicher** können Benutzer möglicherweise:
-
-- Speicher aktivieren oder deaktivieren
-- Gespeicherte Voreinstellungen überprüfen
-- Prüfen einzelner Speichereinträge
-- Gespeicherte Informationen bearbeiten
-- Speicher löschen, die nicht mehr nützlich sind
-
-Die verfügbaren Steuerelemente können je nach den organisatorischen Einstellungen und dem von Admins aktivierten Adobe-Erlebnis variieren.
-
-## Wichtige Überlegungen
-
-Speicher ist für Personalisierung konzipiert, nicht als Aufzeichnungssystem.
-
-Verlassen Sie sich nicht auf den Speicher als autoritative Quelle für:
-
-- Kundendaten
-- Leistungsdaten der Kampagne
-- Rechtliche Anforderungen
-- Compliance-Entscheidungen
-- Sicherheitsentscheidungen
-
-Der Speicher funktioniert auch nicht:
-
-- Zugriff auf Adobe-Produkte gewähren
-- Zusätzliche Berechtigungen bereitstellen
-- Governance-Steuerung überschreiben
-- Ersetzen von organisatorischen Datensystemen
-
-Befolgen Sie immer die Governance-Richtlinien und Administratorempfehlungen Ihres Unternehmens.
-
-## Wichtige Schlussfolgerungen
-
-Adobe Coworker Memory hilft dabei, sich wiederholende Anweisungen zu reduzieren und personalisiertere KI-Erlebnisse zu schaffen, indem wichtige Voreinstellungen und Korrekturen in Konversationen übernommen werden.
-
-Wenn Sie sich merken, wie Sie gerne arbeiten, können Ihre Mitarbeiter im Laufe der Zeit immer hilfreicher werden, während sie immer noch innerhalb der von Ihrem Unternehmen eingerichteten Governance- und Sicherheitskontrollen arbeiten.
+Bei einem gespeicherten Standard wird kein Zugriff auf Adobe-Produkte oder -Daten gewährt, keine zusätzlichen Berechtigungen bereitgestellt und keine Governance-Steuerung überschrieben. Befolgen Sie die Richtlinien Ihrer Organisation und die Admin-Anleitung.

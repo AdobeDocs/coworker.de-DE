@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
-# Planen eines Launches einer digitalen Kampagne mit [!DNL Coworker]
+# Digitalen Kampagnenstart mit [!DNL Coworker] planen
 
-Wenn Sie einen digitalen Launch für eine neue Eigenschaft planen, müssen Sie in der Regel Analyse-, Zielgruppen-, Kreativ- und Web-Teams für Arbeiten gewinnen, die Wochen dauern können. In diesem Video erfahren Sie, wie Adobe Enterprise Coworker aus einem einzigen Gespräch heraus den digitalen Launch einer neuen Immobilie in Miami plant. Coworker verstehen das Ziel und den Verlauf der ersten Nachricht, kombinieren First-Party-Experience Platform-Daten mit Live-Marktinformationen von Semrush und erstellen dann die Zielgruppe, Kunden-Journey, Inhaltsexperimente und Landingpages - während Governance, Einverständnis und Geschäftsregeln in Kraft bleiben, wobei die Prüfung durch einen Mitarbeiter an den erforderlichen Stellen durchgeführt werden muss.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503880?captions=ger&learn=on)
+Wenn Sie einen digitalen Launch für eine neue Eigenschaft planen, koordinieren Sie in der Regel Analyse-, Zielgruppen-, Kreativ- und Web-Teams. Erfahren Sie aus einem Gespräch, wie Adobe CX Enterprise Coworker einen digitalen Start für eine neue Immobilie in Miami plant. Kombinieren Sie Experience Platform-Daten mit Marktinformationen aus [!DNL SEMrush], um Zielgruppen, Journey, Inhaltsexperimente und Landingpages zu erstellen. Behalten Sie während des Launches Governance, Einverständnis, Geschäftsregeln und menschliche Überprüfungen bei.
 
 ## Priorisieren Sie Ihren Tag und artikulieren Sie ein Ziel
 
@@ -72,13 +69,13 @@ Vor der Erstellung der E-Mail prüft ein Mitarbeiter die Inhaltsanalyse, um zu v
 * Erzeugt Empfehlungen und richtet ein Experiment mit zwei Varianten ein: Variante A (rational) und Variante B (emotional).
 * Konfiguriert alles in Journey Optimizer und erstellt dann die Angebotsseite in Adobe Experience Manager.
 
-## Ergebnisse mit Langzeitgedächtnis messen
+## Kampagnenergebnisse messen {#measure-results-with-long-term-memory}
 
-Einige Wochen nach dem Start verwendet der -Mitarbeiter einen langfristigen Speicher, um zu überprüfen, wie die Kampagne ausgeführt wird:
+Kehren Sie einige Wochen nach dem Start zum Kampagnengespräch zurück, um die Leistung der Kampagne zu überprüfen.
 
-* Misst Ergebnisse anhand derselben Benchmark-Kampagnen aus früheren Gesprächen - es hat nie den Thread verloren.
-* Ermöglicht die Ausführung eines komplexen Launches mit mehreren Systemen, während Governance- und Geschäftsregeln in Kraft bleiben.
-* Hält Überprüfungen durch Mitarbeiter überall verfügbar, wo sie benötigt werden, und markiert die Aufgabe in Adobe Workfront als abgeschlossen.
+Geben Sie die für die Analyse erforderlichen Kampagnen- und Benchmark-Details an. Voreinstellungen für gespeicherten Speicher behalten keinen gesamten Kampagnen-Workflow bei und überwachen nicht automatisch dessen Leistung.
+
+Die Unterscheidung zwischen gespeicherten Voreinstellungen und dem Konversationsverlauf finden Sie unter [Speicher in Coworker](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
 
 ## Warum Coworker für B2C-Marketing wichtig sind
 

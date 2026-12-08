@@ -4,14 +4,14 @@ description: Richten Sie Adobe CX Enterprise Coworker Chat ein, um Customer Jour
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # Erste Schritte mit der Datenanalyse mit dem Coworker Chat
 
-Richten Sie Adobe CX Enterprise Coworker Chat ein, um Ihre Customer Journey Analytics-Datenansichten oder Adobe Analytics Report Suites zu analysieren, und folgen Sie dann einem Arbeitsbeispiel. Einen Überblick darüber, was Sie mit dem Coworker Chat tun können, einschließlich Anwendungsfällen, Fähigkeiten und Best Practices, finden Sie unter [Analysieren von Daten mit dem Coworker Chat](/help/chat/use-cases/data-insights/analytics-overview.md). Informationen zur Verwendung von Coworker in einem Chat-Panel in Customer Journey Analytics Analysis Workspace finden Sie [Verwenden des produktinternen Erlebnisses für Coworker](https://experienceleague.adobe.com/de/docs/analytics-platform/using/cja-workspace/coworker) im Customer Journey Analytics-Handbuch.
+Richten Sie Adobe CX Enterprise Coworker Chat ein, um Ihre Customer Journey Analytics-Datenansichten oder Adobe Analytics Report Suites zu analysieren, und folgen Sie dann einem Arbeitsbeispiel. Einen Überblick darüber, was Sie mit dem Coworker Chat tun können, einschließlich Anwendungsfällen, Fähigkeiten und Best Practices, finden Sie unter [Analysieren von Daten mit dem Coworker Chat](/help/chat/use-cases/data-insights/analytics-overview.md). Informationen zur Verwendung von Coworker in einem Chat-Panel in Customer Journey Analytics Analysis Workspace finden Sie stattdessen unter [Verwenden des produktinternen Erlebnisses für Coworker](https://experienceleague.adobe.com/de/docs/analytics-platform/using/cja-workspace/coworker) im Customer Journey Analytics-Handbuch.
 
 Bevor Sie beginnen, machen Sie sich mit der Oberfläche und den Anpassungsoptionen für den Coworker Chat vertraut und stellen Sie dann sicher, dass Coworker mit Customer Journey Analytics oder Adobe Analytics und den relevanten Datenansichten oder Report Suites verbunden ist.
 
@@ -29,28 +29,28 @@ Bevor Sie den Coworker Chat mit Ihren Customer Journey Analytics- oder Adobe Ana
 * Konversationen
 * Marketplaces
 * Integrations-Server
-* Speicher
+* Gedächtnis
 * Plug-ins
 * Skills
 * Und mehr
 
-Weitere Informationen finden Sie im [Handbuch zur Benutzeroberfläche für den Coworker-Chat](/help/chat/ui-guide.md).
+Weitere Informationen finden Sie im Handbuch zur Benutzeroberfläche des [Coworker Chat](/help/chat/ui-guide.md).
 
 ## Überprüfen der Analytics-Integrationen
 
 Der Coworker Chat stellt eine Verbindung zu Customer Journey Analytics und Adobe Analytics durch Integrationen her. Bevor Sie beginnen, stellen Sie sicher, dass die Integration für Ihr Produkt verbunden ist.
 
-1. Wählen Sie in der [!UICONTROL **in der linken Leiste**] Anpassungen“ aus.
+1. Wählen Sie in der linken Leiste [!UICONTROL **Anpassungen**] aus.
 
-1. Wählen Sie die Registerkarte [!UICONTROL **Integrationen**] und stellen Sie sicher, dass [!UICONTROL **cja-mcp**] und [!UICONTROL **aa-mcp**] in Ihrer Liste der verbundenen Server verfügbar sind.
+1. Select auf der Registerkarte [!UICONTROL **Integrationen**]. Vergewissern Sie sich dann, dass [!UICONTROL **cja-mcp**] und [!UICONTROL **aa-mcp**] in Ihrer Liste der verbundenen Server verfügbar sind.
 
    Verwenden Sie das Suchfeld, um die Liste der verfügbaren Integrationen schnell zu filtern.
 
-   ![Die Registerkarte Integrationen auf der Seite Anpassungen , gefiltert, um aa-mcp anzuzeigen](assets/coworker-mcp-aa.png)
+   ![Die Registerkarte „Integrationen“ auf der Seite „Anpassungen“, gefiltert, um aa-mcp anzuzeigen](assets/coworker-mcp-aa.png)
 
 1. (Bedingt) Wenn die Integration nicht aufgeführt ist, wählen Sie [!UICONTROL **Server hinzufügen**] aus, um sie hinzuzufügen.
 
-   Weitere Informationen finden Sie unter [Verbinden eines Servers](/help/chat/ui-guide.md#server) im Erste-Schritte-Handbuch.
+   Weitere Informationen finden Sie unter [Verbinden eines Servers](/help/chat/ui-guide.md#server) im Handbuch „Erste Schritte“.
 
 ## Herstellen einer Verbindung zur richtigen Datenansicht oder Report Suite
 
@@ -60,7 +60,7 @@ Möglicherweise haben Sie Zugriff auf verschiedene Datenansichten in Customer Jo
 
 ### Festlegen, welche Datenansichten oder Report Suites Sie verwenden möchten
 
-Teilen Sie Ihrem Mitarbeiter die Arten von Fragen mit, die Sie beantwortet haben möchten, und fragen Sie ihn, auf welche Datenansichten oder Report Suites Sie Zugriff haben, die diese Informationen bereitstellen. Sie können auch [Datenansicht oder Report Suite als Voreinstellung im Speicher festlegen](#add-a-data-view-or-report-suite-preference-in-memory).
+Teilen Sie Ihrem Mitarbeiter die Arten von Fragen mit, die Sie beantwortet haben möchten, und fragen Sie ihn, auf welche Datenansichten oder Report Suites Sie Zugriff haben, die diese Informationen bereitstellen. Sie können auch [Berichtsstandardwerte im Speicher speichern](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **Sie:**
 
@@ -74,7 +74,7 @@ Ich bin daran interessiert zu erfahren, wo Kunden auf der Kunden-Journey abbrech
 
 >[!BEGINSHADEBOX]
 
-Sie haben Zugriff auf drei Datenansichten. Die `Customer lifecycle` Datenansicht enthält die folgenden Dimensionen und Metriken, die am besten für die Beantwortung Ihrer Frage geeignet sind.
+Sie haben Zugriff auf drei Datenansichten. Die Datenansicht `Customer lifecycle` enthält die folgenden Dimensionen und Metriken, die am besten für die Beantwortung Ihrer Frage geeignet sind.
 
 >[!ENDSHADEBOX]
 
@@ -90,19 +90,19 @@ Toll, verwenden wir diese Datenansicht.
 
 >[!BEGINSHADEBOX]
 
-Okay, ich werde die `Customer lifecycle` Datenansicht verwenden, um zukünftige Fragen in dieser Chat-Sitzung zu beantworten.
+Okay, ich verwende die Datenansicht `Customer lifecycle`, um zukünftige Fragen in dieser Chat-Sitzung zu beantworten.
 
 >[!ENDSHADEBOX]
 
-### Datenansicht oder Report Suite-Voreinstellung im Speicher hinzufügen
+### Berichtsstandardwerte speichern {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Der Coworker Chat enthält eine Speicherfunktion, mit der Sie Zugriff auf Informationen erhalten, die sich über alle Chats erstrecken. Es empfiehlt sich, die von Ihnen bevorzugten Datenansichten oder Report Suites als Voreinstellungen im Arbeitsspeicher des Kollegen hinzuzufügen.
+Bitten Sie den Kollegen-Chat ausdrücklich, sich Ihre standardmäßige Datenansicht oder Report Suite zu merken. Bitten Sie ihn beispielsweise daran zu erinnern, dass Ihre Standarddatenansicht `Customer lifecycle` ist.
 
-1. Wählen Sie im Coworker Chat in der linken Navigationsleiste das Speichersymbol aus.
+Sie können auch Voreinstellungen für Datensätze, Dimensionen und Filter anfordern. Ein Mitarbeiter bewertet, ob die angeforderten Voreinstellungen gültig sind.
 
-1. Geben Sie auf der Speicherseite im Abschnitt [!UICONTROL **Gespeicherte Voreinstellungen**] eine oder mehrere Datenansichten oder Report Suites an, die der Coworker Chat in Ihren Chats verwenden soll.
+Überprüfen Sie die Bestätigungskarte oder Benachrichtigung im Chat, wenn ein Kollege die Voreinstellung speichert. Der Kollege wendet den gespeicherten Standard an, wenn dies in späteren Konversationen relevant ist.
 
-   ![Speicherabschnitt in der linken Leiste](../../assets/coworker-memory.png)
+Eine gespeicherte Voreinstellung gewährt keinen Datenzugriff und definiert keine Metriken. Informationen zu unterstützten Voreinstellungen und Ausschlüssen finden Sie unter [Speicher in Coworker](/help/customizations/memory/what-is-memory.md).
 
 ## Beispiel: Finden Sie heraus, wo Kunden abbrechen
 
@@ -112,7 +112,7 @@ Als Marketing-Manager, Merchandiser oder Wachstumsleiter möchten Sie vielleicht
 
 >[!NOTE]
 >
->Die folgenden Abbildungen zeigen beispielhafte Daten für einen fiktiven retailer, [!DNL TechPulse Electronics], der verwendet wird, um die Form des Gesprächs zu zeigen.
+>Die folgenden Abbildungen zeigen beispielhafte Daten für eine fiktive retailer [!DNL TechPulse Electronics], die zur Darstellung der Konversationsform verwendet wird.
 
 ### Die Arten von Fragen, die Sie stellen können
 
@@ -153,13 +153,13 @@ Hier verliert man Menschen:
 | Sessions | 137,476 | 45,0 % Produkt ansehen | 55% verlassen, ohne Produkte zu durchsuchen |
 | Produktansichten | 61,845 | 55,0 % In den Warenkorb | 45 % durchsuchen, aber nicht hinzufügen |
 | Hinzufügungen zum Warenkorb | 34,045 | 16,4 % Kauf | 83,6 % Warenkorbabbruch |
-| Käufe | 5,582 | – | – |
+| Käufe | 5,582 | — | — |
 
 **Die große Erkenntnis: Der zu kaufende Warenkorb ist Ihr größtes Leck**
 
 28.463 Personen fügen Artikel zu ihrem Warenkorb hinzu, schließen den Kauf jedoch nie ab. Dies entspricht einer Abgaberate von 83,6 % bei Warenkorb - dem bei weitem größten Einzelfehler.
 
-**Was dies über Prioritäten sagt:**
+**Was Sie daraus über Prioritäten lernen können:**
 
 | Priorität | Problem | Opportunity-Umfang |
 | --- | --- | --- |
@@ -193,7 +193,7 @@ Okay, lassen Sie uns nach Marketing-Kanal aufschlüsseln
 
 ![Funnel-Tabelle mit den Konversionsraten und Abbrüchen aufgeschlüsselt nach Marketing-Kanal](../../assets/coworker-funnel-response2.png)
 
-Es gibt eine benutzerdefinierte Dimension **Marketing** Kanal. Lassen Sie mich den funnel daran entnehmen, dann die Konversionsraten pro Kanal berechnen und feststellen, wo jeder Kanal undicht ist.
+Es gibt eine benutzerdefinierte Dimension **Marketing-Kanal**. Lassen Sie mich den funnel daran entnehmen, dann die Konversionsraten pro Kanal berechnen und feststellen, wo jeder Kanal undicht ist.
 
 **Das Urteil: Das Leck ist nicht kanalspezifisch**
 
@@ -214,13 +214,13 @@ Das ist eine wirklich aufschlussreiche Erkenntnis. Hier finden Sie die Aufschlü
 1. Kein Kanal ist bei der Konvertierung signifikant besser oder schlechter. Die Gesamtkonversionsraten liegen dicht zwischen 3,8 % und 4,2 %, und der Umsatz pro Sitzung ist nahezu identisch (495 - 512 $).
 1. Wo die Auswirkungen auf das Volumen am wichtigsten sind: Die bezahlte Suche verliert die meisten Menschen in absoluten Zahlen (9.015 Warenkorbabbrüche), gefolgt von der organischen Suche (6.449 verloren). Dies sind die größten Chancen in Bezug auf den Wert eines Dollars, da sie den meisten Traffic verursachen.
 
-**Was sagt Ihnen das strategisch**
+**Was Ihnen das strategisch sagt**
 
 Die Marketing-Kanäle machen ihren Job - sie alle bringen die Leute dazu sich zu interessieren und fügen zum Warenkorb zu ähnlichen Preisen hinzu. Das Problem liegt im Downstream des Marketings: Ihr Checkout und Zahlungsfluss ist dort, wo das Geld durchsickert.
 
 **Empfohlene nächste Untersuchungen:**
 
-1. Aufschlüsselung des Verlassens des Warenkorbs auf Mobilgeräte nach Produktkategorie — Ist es bei teuren Artikeln (was auf Probleme mit dem Vertrauen in den mobilen Zahlungsverkehr hindeutet) schlechter?
+1. Aufschlüsselung des Verlassens des Warenkorbs für Mobilgeräte nach Produktkategorie — Ist es bei teuren Artikeln (was auf Probleme mit dem Vertrauen in den mobilen Zahlungsverkehr hindeutet) schlechter?
 1. Sehen Sie, welche Marketing-Kanäle den meisten mobilen Traffic verursachen - geben Sie dafür bezahlte Medienbudgets aus, um Leute in ein kaputtes mobiles funnel zu schicken?
 1. Überprüfen Sie, ob ein Seiten- oder Site-Abschnittssignal vorliegt - können wir sehen, welche Checkout-Seiten mobile Benutzer zuletzt aufgerufen haben, bevor sie aufgeben?
 
@@ -242,9 +242,9 @@ Interessant. Versuchen wir, nach Gerätetyp aufzuschlüsseln.
 
 >[!BEGINSHADEBOX]
 
-![Funnel-Tabelle mit Konversionsraten und Abbrüchen aufgeschlüsselt nach Gerätetyp](../../assets/coworker-funnel-response3.png)
+![Funnel-Tabelle mit den Konversionsraten und Abbrüchen aufgeschlüsselt nach Gerätetyp](../../assets/coworker-funnel-response3.png)
 
-**Gefunden: Der mobile Checkout ist defekt**
+**Gefunden: Der mobile Checkout ist fehlerhaft**
 
 Der funnel ist geräteübergreifend bis zum Checkout identisch - dann fällt Mobile von einer Klippe:
 
@@ -259,7 +259,7 @@ Der funnel ist geräteübergreifend bis zum Checkout identisch - dann fällt Mob
 | Metrik | Desktop | Mobile | Lücke |
 | --- | --- | --- | --- |
 | Warenkorb zur Kaufrate | 23.2% | 8.1% | 15 Prozentpunkte |
-| Mobile ist | — | 2,8fach schlechter | — |
+| Mobile ist | – | 2,8fach schlechter | — |
 | Transaktionsabbrüche | 13,274 | 12,178 | Nahezu das gleiche absolute Volumen |
 
 Das Browsen und Hinzufügen zum Warenkorb funktioniert auf Mobilgeräten einwandfrei (identische Browser-Rate von ~45 %, ~55 % Quote von Hinzufügungen zum Warenkorb). Die Menschen sind gleichermaßen interessiert und engagiert. Aber irgendetwas im mobilen Checkout-Fluss bringt Konversionen zum Erliegen.
@@ -279,11 +279,11 @@ Das Datenmuster (gleiches Engagement, katastrophaler Checkout-Rückgang) ist ein
 
 **Empfohlene nächste Schritte:**
 
-1. Aufschlüsselung des Verlassens des Warenkorbs auf Mobilgeräte nach Produktkategorie — Ist es bei teuren Artikeln (was auf Probleme mit dem Vertrauen in den mobilen Zahlungsverkehr hindeutet) schlechter?
+1. Aufschlüsselung des Verlassens des Warenkorbs für Mobilgeräte nach Produktkategorie — Ist es bei teuren Artikeln (was auf Probleme mit dem Vertrauen in den mobilen Zahlungsverkehr hindeutet) schlechter?
 1. Sehen Sie, welche Marketing-Kanäle den meisten mobilen Traffic verursachen - geben Sie dafür bezahlte Medienbudgets aus, um Leute in ein kaputtes mobiles funnel zu schicken?
-1. Überprüfen Sie, ob die Kampagne „Holiday_flash_sale“ eine bessere Checkout-Konversion hatte - dringengesteuerte Kampagnen könnten die Checkout-Reibung überwinden.
+1. Überprüfen Sie, ob die Kampagne „holiday_flash_sale“ eine bessere Checkout-Konversion hatte - dringengesteuerte Kampagnen könnten die Checkout-Reibung überwinden.
 
-**Welche möchten Sie untersuchen, oder reicht dieser Beweis, um ihn zu Ihrem UX- und Checkout-Team zu bringen?**
+**Welche möchten Sie untersuchen, oder reicht dieser Nachweis aus, um ihn zu Ihrem UX- und Checkout-Team zu bringen?**
 
 >[!ENDSHADEBOX]
 
@@ -303,9 +303,9 @@ Was soll ich also tun?
 
 Basierend auf dem, was die Daten zeigen, würde ich mich hier konzentrieren:
 
-* **Reparieren Sie den mobilen Checkout - es ist kein Kanalproblem.** Jeder Kanal konvertiert Personen zu einem ähnlichen, gesunden Tempo in den Warenkorb, sodass die Anzeigenausgaben überall funktionieren. Der Umsatz geht insbesondere im Mobile-Checkout-Fluss verloren, in den die Fehlerbehebung gehört.
-* **Beginnen Sie mit der Zahlung und Formularreibung.** Dies sind die häufigsten Gründe dafür, dass vorsätzliche Mobilkäufer ihren Warenkorb verlassen. Mobile Wallet-Optionen anzubieten und das Formular zu kürzen sind in der Regel die schnellsten Gewinne.
-* **Überprüfen Sie nach der Behebung erneut.** Sobald die Checkout-Änderungen versendet werden, sollten Sie überprüfen, ob sich die Warenkorb-Kaufrate von Mobile auf die Desktop-Rate von 23,2 % zubewegt.
+* **Mobile-Checkout beheben - es handelt sich nicht um ein Kanalproblem.** Jeder Kanal konvertiert Personen zu einem ähnlichen, gesunden Tempo in den Warenkorb, sodass die Anzeigenausgaben überall funktionieren. Der Umsatz geht insbesondere im Mobile-Checkout-Fluss verloren, in den die Fehlerbehebung gehört.
+* **Beginnen Sie mit der Zahlung und Formularreibungszeit.** Dies sind die häufigsten Gründe dafür, dass vorsätzliche Mobilkäufer ihren Warenkorb verlassen. Mobile Wallet-Optionen anzubieten und das Formular zu kürzen sind in der Regel die schnellsten Gewinne.
+* **Nach der Fehlerbehebung erneut überprüfen.** Sobald die Checkout-Änderungen versendet werden, sollten Sie überprüfen, ob sich die Warenkorb-Kaufrate von Mobile auf die Desktop-Rate von 23,2 % zubewegt.
 
 Soll ich das als Projekt speichern, damit Sie es verfolgen können, oder einen Warnhinweis einrichten, wenn der Kauf von Mobilgeräten per Warenkorb unter einen Schwellenwert fällt?
 
@@ -328,8 +328,8 @@ Nachdem ein Kollege eine Visualisierung erstellt hat, können Sie sie in Analysi
 
 1. Wählen Sie neben einer in Coworker erstellten Visualisierung eine der folgenden Optionen aus:
 
-   * [!UICONTROL **Analysieren in CJA**] für eine Visualisierung, die auf einer Customer Journey Analytics-Datenansicht basiert
-   * [!UICONTROL **Analysieren in Analysis Workspace**] für eine Visualisierung, die auf einer Adobe Analytics Report Suite basiert
+   * [!UICONTROL **In CJA analysieren**] für eine Visualisierung, die auf einer Customer Journey Analytics-Datenansicht basiert
+   * [!UICONTROL **In Analysis Workspace analysieren**] für eine Visualisierung, die auf einer Adobe Analytics Report Suite basiert
 
 1. Wenn die Visualisierung in Analysis Workspace geöffnet ist, können Sie die Browser-Benutzeroberfläche per Drag-and-Drop verwenden, um Änderungen vorzunehmen, Ihre Analyse weiter zu erstellen und vieles mehr. In Customer Journey Analytics können Sie auch eine Zielgruppe erstellen.
 
@@ -339,4 +339,4 @@ Nachdem ein Kollege eine Visualisierung erstellt hat, können Sie sie in Analysi
 
 ## Nächste Schritte
 
-Weitere Anwendungsfälle, die Fähigkeiten, die Coworker Chat zur Analyse Ihrer Daten verwendet, und Best Practices für das Schreiben von Eingabeaufforderungen finden Sie unter [Analysieren von Daten mit dem Coworker Chat](/help/chat/use-cases/data-insights/analytics-overview.md).
+Weitere Anwendungsfälle, die Fähigkeiten, die Coworker Chat zur Analyse Ihrer Daten verwendet, und Best Practices für das Schreiben von Eingabeaufforderungen finden Sie unter [Daten mit Coworker Chat analysieren](/help/chat/use-cases/data-insights/analytics-overview.md).

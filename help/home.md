@@ -4,9 +4,9 @@ description: Erfahren Sie mehr über Adobe CX Enterprise Coworker, ein KI-gestü
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # Übersicht über CX Enterprise Coworker {#overview}
@@ -25,7 +25,7 @@ Coworker Chat und Coworker Projects nutzen die folgenden Bausteine, sofern nicht
 * **Kenntnisse:** Verwenden Sie wiederverwendbare Playbooks im einfachen Markdown für gängige Aufgaben im Bereich Kundenerlebnisse.
 * **MCP-Connectoren:** Sie können über verwalteten Zugriff über Adobe und externe Systeme hinweg agieren, indem Sie integrierte Connectoren oder Ihre eigenen verwenden.
 * **Governance:** Behalten Sie die Kontrolle durch Validierungs-Gates, von Ihrer Adobe-Organisation übernommene Berechtigungen, Prüfungen vor der Ausführung von Aktionen und ein Audit-Protokoll.
-* **Arbeitsspeicher:** Wenden Sie Voreinstellungen, Entscheidungen und Korrekturen sitzungsübergreifend an, von Organisationsregeln bis hin zu Ihren persönlichen Voreinstellungen.
+* **Arbeitsspeicher:** Speichern Sie die unterstützten beruflichen Voreinstellungen und Arbeitsstandards explizit und wenden Sie diese dann automatisch an, wenn sie für alle Konversationen relevant sind.
 * **Collaboration (nur Kooperationsprojekte):** Alle Stakeholder an einem Projekt-Thread halten und von Kurzfassung bis Launch Reviews, Genehmigungen und Agentenausgaben mit der Arbeit verbinden.
 
 ## Erlebnis auswählen

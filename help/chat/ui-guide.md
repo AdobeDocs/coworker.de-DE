@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 4%
 ---
 # Erste Schritte mit dem Coworker Chat {#ui-guide}
@@ -107,7 +107,7 @@ So stellen Sie einer Kollegin eine Frage:
 1. [Kollegen öffnen](#sign-in).
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Wählen Sie eine Eingabeaufforderung unter **[!UICONTROL Empfohlen für Sie]**. Der Coworker Chat fügt es in das Eingabefeld ein, wo Sie es bearbeiten können.
+   * Select hat eine Eingabeaufforderung unter **[!UICONTROL für Sie vorgeschlagen]**. Der Coworker Chat fügt es in das Eingabefeld ein, wo Sie es bearbeiten können.
    * Geben Sie Ihre eigene Anfrage in das Feld **[!UICONTROL Kollegen um alles bitten]** ein.
 
 1. (Optional) Fügen Sie einen Kontext hinzu, wählen Sie aus, wie der Coworker Chat antwortet, oder diktieren Sie Ihre Nachricht. Siehe [Kontext hinzufügen und einen Antwortstil auswählen](#input-options).
@@ -264,10 +264,12 @@ Ein Plug-in bündelt Fähigkeiten und Server, sodass Sie sie gemeinsam installie
 
 ### Speicher verwalten
 
-Mit dem Arbeitsspeicher können Sie Ihre Präferenzen in allen Konversationen speichern, sodass Antworten im Laufe der Zeit relevant bleiben. Über die Registerkarte **[!UICONTROL Arbeitsspeicher]** können Sie steuern, was beibehalten wird.
+Bitten Sie den Kollegen-Chat ausdrücklich, sich an unterstützte berufliche Voreinstellungen und Arbeitsstandards zu erinnern. Der Kollege wendet gespeicherte Voreinstellungen automatisch an, wenn sie in späteren Konversationen relevant sind.
 
-1. Klicken Sie auf der Seite „Anpassungen“ auf **[!UICONTROL Speicher]**.
-1. **[!UICONTROL Speicher aktivieren]**. Schalten Sie sie aus, um zu verhindern, dass sich Benutzer über Sitzungen hinweg an den Chat erinnern.
-1. Überprüfen Sie unter **[!UICONTROL Gespeicherte Voreinstellungen]**, was im Coworker Chat gespeichert wurde. Sie können jeden Eintrag bearbeiten, löschen oder überprüfen und Einträge nach Kategorie filtern.
-1. Verwenden Sie den **[!UICONTROL Verlauf gespeicherter Erinnerungen]**, um eine Zeitleiste der Änderungen an Ihren Erinnerungen anzuzeigen.
+Gehen Sie zu **[!UICONTROL Anpassungen]** > **[!UICONTROL Speicher]**, um gespeicherte Speicher anzuzeigen, zu löschen oder Speicher auf Benutzerebene zu deaktivieren.
 
+Um eine Voreinstellung zu bearbeiten, bitten Sie den Kollegen-Chat, sie im Chat zu aktualisieren.
+
+Unterstützte Beispiele und Bereichsgrenzen finden Sie unter [Speicher in Coworker](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
