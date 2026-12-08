@@ -4,9 +4,9 @@ title: Chat-Workflows für Kollegen
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '9536'
+source-wordcount: '9362'
 ht-degree: 9%
 ---
 # Chat-Workflows für Kollegen {#use-cases}
@@ -274,19 +274,17 @@ Verwenden Sie den Coworker Chat, um Kampagnennachrichtenkopien und E-Mail-HTML z
 
 * [Mitarbeiterin bzw. Mitarbeiter für Content-Management](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} bietet Details zu Content-Management-Tools und verfügbaren Kenntnissen in Adobe Journey Optimizer.
 
-## Orchestrierte Kampagnen
+## Orchestrierte Journey Optimizer-Kampagnen
 
-Verwenden Sie den Kollegen-Chat, um in Adobe Journey Optimizer orchestrierte Kampagnen zu finden und zu untersuchen und Workflow-Diagramme zu rendern. Diese Fähigkeiten sind schreibgeschützt: Das Erstellen oder Bearbeiten orchestrierter Kampagnen wird vom aktuellen Toolset nicht unterstützt und orchestrierte Kampagnenanalysen und Leistungsberichte werden nicht unterstützt.
+Verwenden Sie den Coworker Chat, um in Adobe Journey Optimizer orchestrierte Kampagnen zu finden und zu untersuchen und ihre Aktivitäten grafisch darzustellen. Diese Qualifikation ist schreibgeschützt: Das Erstellen, Bearbeiten, Veröffentlichen oder Löschen orchestrierter Kampagnen wird nicht unterstützt und orchestrierte Kampagnenanalysen und Leistungsberichte werden nicht unterstützt.
 
 | Workflow | Beschreibung | Skills | Anwendung | Beispiel-Prompts |
 | --- | --- | --- | --- | --- |
-| [Orchestrierte Kampagnen suchen und durchsuchen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-list){target="_blank"} | Auflisten, Durchsuchen, Filtern, Suchen, Zählen oder einen Überblick über Ihre orchestrierten Kampagnen erhalten, die als Dashboard mit Metrikkarten, Diagrammen und einer Kampagnentabelle gerendert werden | Orchestrierte Kampagnenliste | Adobe Journey Optimizer (AJO) | „Listet alle meine orchestrierten Kampagnen auf.“ <br> „Zeigen Sie mir die LIVE-orchestrierten Kampagnen.“ <br> „Wie viele orchestrierte Kampagnen verwenden E-Mails?“ <br> „Von Xavier erstellte orchestrierte Kampagnen anzeigen.“ <br> „Durchsuchen von orchestrierten Kampagnen in der Produktions-Sandbox.“ <br> „Orchestrierte Kampagnen nach dem Status „ENTWURF“ filtern.“ |
-| [Überprüfen einer orchestrierten Kampagne](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-get){target="_blank"} | Alles über eine einzelne benannte oder identifizierte orchestrierte Kampagne erfahren: Details, Status, Metadaten, Lebenszyklusverlauf und Ausführungsverlauf, und ihr Aktivitätsdiagramm visualisieren | Orchestrierte Kampagne abrufen | Adobe Journey Optimizer (AJO) | „Zeigen Sie mir die Details der orchestrierten Kampagne zur Rückgewinnung von Interaktionen im Sommer.“ <br> „Wer hat die Begrüßungsserie OC veröffentlicht?“ <br> „Den Lebenszyklusverlauf meiner Kampagne im 3. Quartal anzeigen.“ <br> „Wie oft wurde die von der Weihnachtsaktion orchestrierte Kampagne ausgeführt?“ <br> „Zeichnen/Visualisieren des Diagramms für das Onboarding-OC.“ <br> „Ist die von Ihnen koordinierte Kampagne zum Warenkorbabbruch fehlgeschlagen?“ |
-| [Workflow-Diagramm rendern](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-workflow-renderer){target="_blank"} | Rendern Sie einen Workflow oder ein Orchestrierungsdiagramm, das als JSON-Payload mit Knoten und Kanten bereitgestellt wird, als visuelles Diagramm. <br> Verwenden Sie sie nur, wenn sich die Diagramm-Payload bereits in der Konversation befindet. <br> Um den Graphen einer Kampagne nach Name oder ID zu zeichnen, verwenden Sie Orchestrierte Kampagnen abrufen . | Orchestrierter Kampagnen-Workflow-Renderer | Adobe Journey Optimizer (AJO) | „Dieses Workflow-Diagramm als Diagramm rendern.“ <br> „Visualisieren Sie dieses Orchestrierungsdiagramm.“ |
+| [Orchestrierte Kampagnen suchen und überprüfen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-workflow){target="_blank"} | Auflisten, Filtern nach Tag-Namen, Suchen oder Zählen der orchestrierten Kampagnen als Dashboard oder Abrufen einer orchestrierten Kampagne nach Name oder ID: Details, Status, Lebenszyklus, Ausführungsverlauf, eingebettete Kampagnen, Deep-Link oder Aktivitätsdiagramm | Orchestrierter Kampagnen-Workflow | Adobe Journey Optimizer (AJO) | „Listet alle meine orchestrierten Kampagnen auf.“ <br> „Live-OCs mit E-Mail anzeigen.“ <br> „Wie viele orchestrierte Kampagnen sind mit Treue getaggt?“ <br> „Zeigen Sie mir die Details des OC zur erneuten Interaktion mit dem Sommer.“ <br> „Wer hat die Begrüßungsserie OC veröffentlicht?“ <br> „Ist das Ferienangebot fehlgeschlagen?“ <br> „Zeichnen Sie das Diagramm für die orchestrierte Onboarding-Kampagne.“ |
 
 **Verwandte Informationen**
 
-* [Mitarbeiter für orchestrierte Kampagnen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills){target="_blank"} bietet detaillierte Anleitungen, Anwendungsfälle und Beispielaufforderungen für die Kenntnisse zu „Orchestrierte Kampagnenliste“, „Orchestrierte Kampagnen abrufen“ und „Orchestrierte Kampagnen-Workflow-Renderer“ in Adobe Journey Optimizer.
+* [Mitarbeiter für orchestrierte Kampagnen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills){target="_blank"} bietet detaillierte Anleitungen, Anwendungsfälle und Beispielaufforderungen für die Kenntnisse über den orchestrierten Kampagnen-Workflow in Adobe Journey Optimizer.
 
 ## Campaign v8
 
