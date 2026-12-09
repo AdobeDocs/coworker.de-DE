@@ -6,15 +6,16 @@ description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie I
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 21%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [Anleitung für Mitarbeiter](home.md)
+- [Globale Bereitschaft](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker für KI-Plattformen](/help/ai-platforms.md)
 - Administration {#administration}
   - [Zugriffssteuerung für Kollegen](./administration/access-control.md)
@@ -42,7 +43,7 @@ ht-degree: 21%
         - [Experience Platform-Anomalien erkennen](./chat/use-cases/data-insights/anomaly-detection.md)
         - [Beschleunigen von Dateneinblicken](./chat/use-cases/data-insights/accelerate-data-insights.md)
       - Journey-Analyse {#journey-analysis}
-        - [Übersicht](./chat/use-cases/data-insights/journey-analysis.md)
+        - [Überblick](./chat/use-cases/data-insights/journey-analysis.md)
       - Zielgruppen- und Segmentanalyse {#audience-and-segment-analysis}
         - [Übersicht](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - Geschäftsergebnis {#business-performance}
