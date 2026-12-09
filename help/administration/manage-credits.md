@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ Grenzwerte sind standardmäßig deaktiviert. Bis zum Festlegen eines Limits änd
 ## Offene Kreditverwaltung {#open-credit-management}
 
 1. Öffnen Sie das Coworker-Erlebnis. Anweisungen finden Sie unter [Bei Kollegen anmelden](/help/chat/ui-guide.md#sign-in).
-1. Öffnen Sie das Profilmenü und wählen Sie **[!UICONTROL Admin-Einstellungen]** aus.
-1. Select **[!UICONTROL Guthaben]**.
+1. Öffnen Sie das Profilmenü und klicken Sie auf **[!UICONTROL Admin-Einstellungen]**.
+1. Klicken Sie auf **[!UICONTROL Guthaben]**.
 
    Die Seite **[!UICONTROL Guthaben]** wird mit zwei Registerkarten geöffnet: **[!UICONTROL Übersicht]** und **[!UICONTROL Kreditnutzung]**.
 
@@ -118,7 +118,7 @@ Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und fü
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-Um zu den Limiteinstellungen zu wechseln, wählen Sie **[!UICONTROL Limits verwalten]** auf der Registerkarte **[!UICONTROL Übersicht]** aus.
+Um zu den Limiteinstellungen zu wechseln, klicken Sie auf der Registerkarte **[!UICONTROL Übersicht]** auf **[!UICONTROL Limits verwalten]**.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Überprüfen Sie die Zusammenfassung Ihrer Auswahl.
-1. Wählen Sie **[!UICONTROL Anwenden]** aus.
+1. Klicken Sie auf **[!UICONTROL Übernehmen]**.
 
    Die Benutzerliste zeigt jetzt für jeden ausgewählten Benutzer das monatliche Limit an. Neue Benutzer erhalten das Standardlimit von ihrer ersten Verwendung, falls Sie eines festlegen.
 
