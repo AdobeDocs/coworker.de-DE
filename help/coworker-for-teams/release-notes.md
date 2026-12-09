@@ -4,14 +4,40 @@ title: Versionshinweise zu CX Enterprise Coworker für Teams
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
+source-git-commit: fa8baee2d0623a6370072b2c5a319dba21037832
 workflow-type: tm+mt
-source-wordcount: '6232'
+source-wordcount: '6429'
 ht-degree: 0%
 ---
 # Versionshinweise zu Adobe CX Enterprise Coworker für Teams {#release-notes}
 
 Die Versionen von Coworker for Teams basieren auf einem kontinuierlichen Bereitstellungsmodell, das eine besser skalierbare, schrittweise Implementierung von Funktionen ermöglicht.
+
+## Dezember 2026 {#dec-2026}
+
+**Veröffentlichungsdatum: 4. Dezember 2026**
+
+* Weitere Informationen zum Abschließen des Setups finden Sie unter Übersichtlichere Subdomain-Status und Anleitung .
+* DNS-Einträge überprüfen und Absender von verifizierten Subdomains hinzufügen.
+* Sortieren Sie Subdomain- und Absendertabellen nach ihren Spaltenüberschriften.
+* Einschränkungen von Subdomains und doppelte Setups erklären Probleme in Ihrer Sprache.
+* Ändern Sie die Größe der Testverwaltungsspalten, um längere Beschriftungen und Daten zu lesen.
+* Die Beschriftungen für die E-Mail-Bearbeitung und -Administration verwenden eine konsistentere Groß-/Kleinschreibung.
+* Senden Sie benutzerdefinierte Anweisungen per E-Mail direkt mit der Eingabetaste.
+* E-Mail-Vorschläge bleiben beim Ändern der Größe von Bedienfeldern in Reichweite.
+* E-Mail-Abschnitte scrollen bei langsamen Ziehbewegungen reibungslos.
+* Die ausgewählten Antwortoptionen sind klarer und leichter lesbar.
+* Der Onboarding-Fortschritt und Ankündigungen entsprechen Ihrer ausgewählten Sprache.
+* Zusätzliche Schriftstile für Markenbezeichnungen zeigen Bezeichnungen in Ihrer Sprache an.
+* Erforderliche Logofelder erklären fehlende Informationen in Ihrer Sprache.
+* Die Validierung der Unterdrückungs-E-Mail folgt der ausgewählten Anwendungssprache.
+* Der Tastaturfokus kehrt nach dem Hinzufügen des ersten unterdrückten Kontakts zurück.
+* Italienische Vorlagenüberschriften verwenden den korrigierten Wortlaut für Ersteller.
+* Durch das Ersetzen von Logos bleiben Nutzungsrichtlinien für die zukünftige Inhaltserstellung erhalten.
+* Fehler beim Ersetzen von Logos erklären das Problem, ohne Ihre Änderungen zu verändern.
+* Nicht erreichbare Marken-Websites bieten hilfreiche Anleitungen für einen erneuten Versuch.
+* Skill Save Errors bleiben sichtbar, ohne Ihren Entwurf zu verlieren.
+* Senden Sie angehängte Dateien im Chat, ohne eine Nachricht hinzuzufügen.
 
 ## November 2026 {#nov-2026}
 
