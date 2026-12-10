@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: da31900f-0b2e-4267-a5f8-69290b954752
     internal-label: Customer experience management
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '142'
+source-wordcount: '139'
 ht-degree: 5%
 ---
 
@@ -33,10 +33,10 @@ ht-degree: 5%
 
 Laden Sie ein Flussdiagrammbild, z. B. eine PowerPoint-Folie, in CX Enterprise Coworker hoch. In diesem Video erfahren Sie, wie Sie die aus dem Bild extrahierte Eingabeaufforderung überprüfen, das Trigger -Ereignis angeben und einen bearbeitbaren Journey-Entwurf in Adobe Journey Optimizer speichern.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504872/?captions=ger&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504865/?learn=on&enablevpops)
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey: Journey Create](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, ansprechenden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
-- [Mitarbeiterfähigkeiten für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, ein Überblick über Mitarbeiterfähigkeiten in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Erstellung](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, auffordernden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)

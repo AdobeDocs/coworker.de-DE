@@ -4,9 +4,9 @@ description: Weitere Informationen finden Sie in den neuen und aktualisierten Ar
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # Dokumentation – Aktualisierungen {#documentation-updates}
@@ -18,6 +18,7 @@ Auf dieser Seite finden Sie neue und wesentlich aktualisierte Inhalte in der Dok
 **10. Dezember 2026**
 
 * Neu: [Guthaben in Kollegen verwalten](../administration/manage-credits.md). Administratoren können die Kreditnutzung durch Organisationen und Benutzende anzeigen, monatliche Kreditlimits festlegen und Warnhinweise und die Durchsetzung verstehen, wenn Limits erreicht werden.
+* Aktualisiert: [Chat-Workflows für Kollegen](../chat/use-cases/workflows.md). Im Abschnitt Orchestrierte Kampagnen in Journey Optimizer, jetzt Journey Optimizer-Kampagnen genannt, werden auch die Kampagnen-Verwaltungsfähigkeiten aufgelistet, um Aktionen und API-ausgelöste Kampagnen zu erstellen und zu verwalten.
 
 **8. Dezember 2026**
 
@@ -87,7 +88,7 @@ Auf dieser Seite finden Sie neue und wesentlich aktualisierte Inhalte in der Dok
 
 * Neu: [Kanalübergreifende Journey erstellen, simulieren und analysieren](../chat/use-cases/journeys/create-simulate-and-analyze-a-cross-channel-journey-with-cx-enterprise-coworker.md)
 * Neu: [Übersicht über die Journey-Analyse](../chat/use-cases/data-insights/journey-analysis.md)
-* Neu: Übersicht über die Zielgruppen- und Segmentanalyse [&#128279;](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
+* Neu: Übersicht über die Zielgruppen- und Segmentanalyse [](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
 * Neu: [Übersicht über die Unternehmensleistung](../chat/use-cases/data-insights/business-performance.md)
 * Neu: [Übersicht über die Inhaltsleistung](../chat/use-cases/data-insights/content-performance.md)
 * Neu: [Übersicht über Marketing-Messungen und -Attributionen](../chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
