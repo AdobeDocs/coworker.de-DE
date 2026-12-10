@@ -4,10 +4,10 @@ title: Erstellen einer E-Mail-Kampagne
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 0%
+source-wordcount: '1169'
+ht-degree: 1%
 ---
 # Erstellen einer E-Mail-Kampagne {#create-an-email-campaign}
 
@@ -17,7 +17,7 @@ Erfahren Sie, wie Sie in Minuten vollständige E-Mail-Kampagnen generieren und �
 
 Vergewissern Sie sich, dass Sie Folgendes haben:
 
-* Ein gültiges Adobe CX Enterprise Coworker für Teams-Konto ([hier anmelden](https://coworker-campaigns.experience.adobe.com/){target="_blank"} falls noch nicht geschehen).
+* Ein gültiges Adobe CX Enterprise Coworker for Teams-Konto ([Melden Sie sich hier an](https://coworker-campaigns.experience.adobe.com/){target="_blank"}, falls noch nicht geschehen).
 
 * Ihre Marke wurde unter **Kontext** > **Marken** hinzugefügt.
 
@@ -33,15 +33,15 @@ Von der -Startseite aus haben Sie drei Möglichkeiten, um zu beginnen:
 
 **Option 1**: Geben Sie eine Eingabeaufforderung in die zentrale Eingabeaufforderungsleiste ein.
 
-_Verwendung: Wenn Sie genau wissen, was Sie möchten._
+_Verwendungszeitpunkt: Wenn Sie genau wissen, was Sie möchten._
 
-**Option 2**: Wählen Sie eine vorgefertigte Vorlage aus dem Abschnitt **Kampagnenvorlagen** unter der Eingabeaufforderungsleiste.
+**Option 2**: Wählen Sie im Abschnitt **Kampagnenvorlagen** unter der Eingabeaufforderungsleiste eine vorgefertigte Vorlage aus.
 
-_Verwendung: Wenn Sie nicht sicher sind, was Sie möchten._
+_Verwendungszeitpunkt: Wenn Sie nicht sicher sind, was Sie möchten._
 
 **Option 3**: Verwenden Sie eine Option „Help me prompt“ aus der Dropdown-Liste in der Eingabeaufforderungsleiste, damit ein Mitarbeiter für Teams Sie durch das Schreiben Ihrer Eingabeaufforderung führt.
 
-_Verwendung: Wenn Sie eine Ahnung haben, was Sie möchten, aber gerne ein wenig Hilfe hätten (oder „Surprise Me“ verwenden, um überrascht zu werden)._
+_Verwendungszeitpunkt: Wenn Sie eine Vorstellung davon haben, was Sie möchten, aber gerne etwas Hilfe wünschen (oder „Surprise Me“ verwenden möchten, um überrascht zu werden)._
 
 ![Startbildschirm mit den drei verschiedenen Optionen für die ersten Schritte](./assets/create-an-email-campaign-1.png){width="800" zoomable="yes"}
 
@@ -60,13 +60,13 @@ Beispiel:
 
 >[!TIP]
 >
->Weitere Beispiele finden Sie im Artikel _Anwendungsfälle_ .
+>Weitere Beispiele finden Sie im Artikel _Anwendungsfälle_.
 
 >[!NOTE]
 >
 >Wenn Sie bereits über einen Campaign Brief verfügen, laden Sie ihn zusammen mit Ihrer Eingabeaufforderung als zusätzlichen Kontext für den Plan hoch, den er für Sie generiert.
 
-![Eingeben in die eigene Eingabeaufforderung](./assets/create-an-email-campaign-2.png)
+![Eingabe in eigene Eingabeaufforderung](./assets/create-an-email-campaign-2.png)
 
 Wenn Sie Ihre Eingabeaufforderung fertig haben, klicken Sie auf das Nach-oben-Symbol. Mitarbeiter für Teams werden dann:
 
@@ -90,11 +90,11 @@ Zielgruppen werden über CSV hochgeladen. Alle Audiences sind spezifisch für ih
 
    >[!IMPORTANT]
    >
-   >Schließen Sie alle Kontakte aus, die Sie nicht per E-Mail versenden möchten (abgemeldete Benutzer, interne Adressen, Testkonten), bevor Sie den Upload durchführen. Während wir die Funktion schrittweise aktivieren werden, um bestimmte Benutzer auszuschließen oder im Laufe der Testphase Attribute hinzuzufügen, ist sie nicht sofort ab dem Launch-Datum verfügbar.
+   >Schließen Sie vor dem Hochladen alle Kontakte aus, die Sie nicht per E-Mail versenden möchten (abgemeldete Benutzer, interne Adressen, Testkonten). Während wir die Funktion schrittweise aktivieren werden, um bestimmte Benutzer auszuschließen oder im Laufe der Testphase Attribute hinzuzufügen, ist sie nicht sofort ab dem Launch-Datum verfügbar.
 
 ## Schritt 4: Campaign Assets überprüfen und verfeinern
 
-Um Änderungen an Ihrer E-Mail vorzunehmen, scrollen Sie nach rechts. Klicken _unter „Campaign_&quot; auf **Editor öffnen**.
+Um Änderungen an Ihrer E-Mail vorzunehmen, scrollen Sie nach rechts. Klicken Sie unter _Assets_ auf **Editor öffnen**.
 
 ![](./assets/create-an-email-campaign-3.png)
 
@@ -110,13 +110,44 @@ Es gibt zwei Möglichkeiten, Ihre Inhalte zu aktualisieren.
   * „Kürzen Sie den Textkörper.“
   * „Macht die call to action stärker.“
 
-Sie können auch die KI-Schaltflächen verwenden, um den Betreff oder den Preheader zu verfeinern.
+Klicken Sie auf **Absendereinstellungen**, um die KI-Schaltflächen zu verwenden und den Betreff oder den Preheader Ihrer E-Mail zu verfeinern.
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Drücken Sie die Esc-Taste jedes Mal, wenn Sie sich im Editor oder Dialogfeld eines Campaign-Mitarbeiters befinden (Kampagnen, Journey usw.) um schnell zu beenden.
+>Drücken Sie die Esc-Taste jedes Mal, wenn Sie sich im Editor oder Dialogfeld eines Mitarbeiters für Teams befinden (Kampagnen, Journey usw.) um schnell zu beenden.
+
+### Aktionen im Editor
+
+**Desktop- und Mobilansicht**
+
+Select : Klicken Sie auf das Symbol für Mobilgeräte oder Desktops, um zu sehen, wie Ihre E-Mail in den einzelnen Formaten gerendert wird, und nehmen Sie die erforderlichen Änderungen vor.
+
+**Versionsverlauf**
+
+Klicken Sie auf das Symbol Versionsverlauf , um alle vorherigen Versionen Ihrer E-Mail zu überprüfen und bei Bedarf zu einer früheren Version zurückzukehren.
+
+**Bilder und Text generieren**
+
+Select erstellt ein Bild oder einen Textkörper und klickt auf das KI-Symbol, um den Inhalt zu generieren oder neu zu generieren.
+
+Bilder: Geben Sie eine Eingabeaufforderung ein, um ein Bild für Sie erstellen oder bearbeiten zu lassen.
+
+Text: Machen Sie Text kürzer oder länger, aktualisieren Sie den Ton oder lassen Sie ihn komplett neu schreiben. Sie können auch benutzerdefinierte Anweisungen eingeben.
+
+**Bilder in Adobe Express bearbeiten**
+
+Verwenden Sie Adobe Express, um Ihre Bilder in Coworker for Teams zu bearbeiten. Sie können es mit oder ohne Lizenz verwenden.
+
+Benutzende mit einer Lizenz: Sie haben vollen Zugriff auf den Adobe Express Web Editor, mit dem Sie Asset-Einstellungen anpassen, Inhalte mit Firefly generieren, Text hinzufügen und zusätzliche Anpassungen anwenden können. Ausführliche Informationen finden Sie in der [Dokumentation zu Adobe Express](https://helpx.adobe.com/de/express/web.html).
+
+Benutzende ohne Lizenz: Sie können eines der folgenden Tools verwenden:
+
+* Ändern der Bildgröße
+* Entfernen von Hintergründen
+* Zuschneiden von Bildern
+* Konvertierung in JPEG oder PNG
 
 ## Schritt 5: Senden einer Test-E-Mail
 
@@ -130,7 +161,7 @@ Senden Sie die Kampagne vor dem Start an sich selbst, damit Sie sie in einem ech
 
 ## Schritt 6: Starten der Kampagne
 
-Sie können jetzt [Ihre Kampagne starten](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign).
+Sie können die Kampagne jetzt [starten](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign).
 
 ## Häufig gestellte Fragen
 
@@ -138,7 +169,7 @@ Sie können jetzt [Ihre Kampagne starten](/help/coworker-for-teams/launch-manage
 
 Es wird eine gesamte Kampagne für Sie generiert, einschließlich der Strategie, der gewünschten Audience, des Workflows usw. Die durchschnittliche Zeit für die erste Antwort mit Ihrem generierten Inhalt beträgt in der Regel etwa eine Minute.
 
-**Was kann ich tun, wenn der Output-Mitarbeiter für Teams nicht ganz richtig ist?**
+**Was kann ich tun, wenn die Ausgabe des Mitarbeiters für Teams nicht ganz korrekt ist?**
 
 Klicken Sie auf das Feedback-Symbol in der Kopfzeile und teilen Sie uns dies mit, damit wir die Plattform verbessern können.
 
@@ -148,16 +179,20 @@ Sie können beides tun.
 
 **Wie kann ich eine Kampagne speichern, ohne sie zu starten?**
 
-Alle Kampagnen werden automatisch gespeichert. Wenn Sie Zugriff auf aktuelle Unterhaltungen benötigen, stehen diese im Fenster auf der linken Seite zur Verfügung (unter **Chats** wenn Sie Ihre Kampagne noch nicht aufgebaut haben, unter **Kampagnen** wenn vorhanden).
+Alle Kampagnen werden automatisch gespeichert. Wenn Sie Zugriff auf aktuelle Unterhaltungen benötigen, stehen diese im Fenster auf der linken Seite zur Verfügung (unter **Chats**, falls Sie Ihre Kampagne nicht aufgebaut haben, unter **Kampagnen**, falls vorhanden).
 
 **Gibt es eine Dateigrößenbeschränkung für meinen CSV-Upload?**
 
 Ja, die Größenbeschränkung beträgt 8 MB.
 
-**Was passiert, wenn die CSV-Datei meiner Zielgruppe Fehler zurückgibt?**
+**Was passiert, wenn meine Zielgruppen-CSV Fehler zurückgibt?**
 
 Stellen Sie sicher, dass Ihre CSV-Datei keine „umfangreichen“ ausgeblendeten Zeichen enthält.
 
-**Wie kann ich einen Kampagnenentwurf mit einem Teamkollegen zur Überprüfung freigeben?**
+**Wie kann ich einen Kampagnenentwurf für einen Teamkollegen zur Überprüfung freigeben?**
 
 Derzeit ist keine Schaltfläche „Freigeben“ vorhanden. Sie können den Inhalt jedoch als HTML herunterladen oder als PDF- oder Word-Dokument exportieren.
+
+**Behält Adobe die Anmeldeinformationen für Bilder bei?**
+
+Ja, beim Exportieren oder Herunterladen bleiben Ihre Inhalts-Anmeldedaten erhalten, und bei jeder E-Mail-Landung im Posteingang der Endbenutzer (entweder durch Senden einer Test-E-Mail oder Starten einer Kampagne) bleiben die Inhalts-Anmeldedaten erhalten. [Weitere Informationen](/help/coworker-for-teams/c2pa-metadata.md)
