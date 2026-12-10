@@ -4,16 +4,20 @@ description: Weitere Informationen finden Sie in den neuen und aktualisierten Ar
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # Dokumentation – Aktualisierungen {#documentation-updates}
 
 Auf dieser Seite finden Sie neue und wesentlich aktualisierte Inhalte in der Dokumentation zu CX Enterprise Coworker. Die Aktualisierungen werden nach Monat aufgelistet, wobei die aktuellsten zuerst aufgeführt werden. Produktänderungen für Mitarbeiter für Teams finden Sie in den [Versionshinweisen für Mitarbeiter für Teams](../coworker-for-teams/release-notes.md).
 
 ## Dezember 2026 {#dec-2026}
+
+**10. Dezember 2026**
+
+* Neu: [Guthaben in Kollegen verwalten](../administration/manage-credits.md). Administratoren können die Kreditnutzung durch Organisationen und Benutzende anzeigen, monatliche Kreditlimits festlegen und Warnhinweise und die Durchsetzung verstehen, wenn Limits erreicht werden.
 
 **8. Dezember 2026**
 
