@@ -4,9 +4,9 @@ title: Erstellen einer E-Mail-Kampagne
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 1%
 ---
 # Erstellen einer E-Mail-Kampagne {#create-an-email-campaign}
@@ -122,27 +122,37 @@ Klicken Sie auf **Absendereinstellungen**, um die KI-Schaltflächen zu verwenden
 
 **Desktop- und Mobilansicht**
 
-Select : Klicken Sie auf das Symbol für Mobilgeräte oder Desktops, um zu sehen, wie Ihre E-Mail in den einzelnen Formaten gerendert wird, und nehmen Sie die erforderlichen Änderungen vor.
+Select verwendet das Symbol für Mobilgeräte oder Desktops, um zu sehen, wie Ihre E-Mail in den einzelnen Formaten gerendert wird, und um nach Bedarf Änderungen vorzunehmen.
+
+![](./assets/create-an-email-campaign-5.png)
 
 **Versionsverlauf**
 
 Klicken Sie auf das Symbol Versionsverlauf , um alle vorherigen Versionen Ihrer E-Mail zu überprüfen und bei Bedarf zu einer früheren Version zurückzukehren.
 
+![](./assets/create-an-email-campaign-6.png)
+
 **Bilder und Text generieren**
 
 Select erstellt ein Bild oder einen Textkörper und klickt auf das KI-Symbol, um den Inhalt zu generieren oder neu zu generieren.
 
-Bilder: Geben Sie eine Eingabeaufforderung ein, um ein Bild für Sie erstellen oder bearbeiten zu lassen.
+**Bilder**: Geben Sie eine Eingabeaufforderung ein, damit ein Bild für Sie erstellt oder bearbeitet wird.
 
-Text: Machen Sie Text kürzer oder länger, aktualisieren Sie den Ton oder lassen Sie ihn komplett neu schreiben. Sie können auch benutzerdefinierte Anweisungen eingeben.
+![](./assets/create-an-email-campaign-7.png)
+
+**Text**: Machen Sie Text kürzer oder länger, aktualisieren Sie den Ton oder lassen Sie ihn vollständig neu schreiben. Sie können auch benutzerdefinierte Anweisungen eingeben.
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Bilder in Adobe Express bearbeiten**
 
 Verwenden Sie Adobe Express, um Ihre Bilder in Coworker for Teams zu bearbeiten. Sie können es mit oder ohne Lizenz verwenden.
 
-Benutzende mit einer Lizenz: Sie haben vollen Zugriff auf den Adobe Express Web Editor, mit dem Sie Asset-Einstellungen anpassen, Inhalte mit Firefly generieren, Text hinzufügen und zusätzliche Anpassungen anwenden können. Ausführliche Informationen finden Sie in der [Dokumentation zu Adobe Express](https://helpx.adobe.com/de/express/web.html).
+![](./assets/create-an-email-campaign-9.png)
 
-Benutzende ohne Lizenz: Sie können eines der folgenden Tools verwenden:
+**Benutzende mit einer Lizenz**: Sie haben vollen Zugriff auf den Adobe Express-Web-Editor, mit dem Sie Asset-Einstellungen anpassen, Inhalte mit Firefly generieren, Text hinzufügen und zusätzliche Anpassungen anwenden können. Ausführliche Informationen finden Sie in der [Dokumentation zu Adobe Express](https://helpx.adobe.com/de/express/web.html).
+
+**Benutzende ohne Lizenz**: Sie können eines der folgenden Tools verwenden:
 
 * Ändern der Bildgröße
 * Entfernen von Hintergründen
@@ -157,7 +167,7 @@ Senden Sie die Kampagne vor dem Start an sich selbst, damit Sie sie in einem ech
 >
 >Derzeit können Sie nur eine Test-E-Mail an sich selbst senden, und zwar jeweils nur eine.
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## Schritt 6: Starten der Kampagne
 
