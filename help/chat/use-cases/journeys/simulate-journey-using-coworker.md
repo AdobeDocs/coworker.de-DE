@@ -20,9 +20,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '133'
+source-wordcount: '130'
 ht-degree: 1%
 ---
 
@@ -34,6 +34,6 @@ Verwenden Sie den -Mitarbeiter, um eine Adobe Journey Optimizer-Journey mit auto
 
 ## Siehe auch
 
-- [Coworker for Journey: Journey Simulation](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-simulation){target="_blank"} mit wichtigen Anwendungsfällen und Einschränkungen der Simulation von Journey mit Coworker.
-- [Mitarbeiterfähigkeiten für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, ein Überblick über Mitarbeiterfähigkeiten in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Simulation](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-simulation){target="_blank"}, mit wichtigen Anwendungsfällen und Einschränkungen für die Simulation von Journey mit Kollegen.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)

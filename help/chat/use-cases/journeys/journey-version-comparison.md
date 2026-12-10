@@ -7,9 +7,9 @@ doc-type: Feature Video
 duration: 243
 last-substantial-update: '2026-11-04T00:00:00.000Z'
 jira: KT-22988
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '140'
 ht-degree: 8%
 ---
 
@@ -21,6 +21,6 @@ Erfahren Sie, wie Sie mit Coworker Versionen einer Adobe Journey Optimizer-Journ
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-tools){target="_blank"} Journey-Tools für den Versionsvergleich und Beispielaufforderungen.
-- [Mitarbeiterfähigkeiten für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, ein Überblick über Mitarbeiterfähigkeiten in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Tools](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-tools){target="_blank"} für den Anwendungsfall „Versionsvergleich“ und Beispielaufforderungen.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)
