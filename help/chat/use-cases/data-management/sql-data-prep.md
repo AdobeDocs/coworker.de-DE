@@ -31,7 +31,7 @@ Sie können die Datensätze identifizieren, die Sie in Ihrer Anfrage verwenden m
 
 Nachdem ein Mitarbeiter die SQL generiert oder aktualisiert hat, können Sie die Konversation fortsetzen, um eine Vorschau der Ergebnisse anzuzeigen, die Abfrage zu verfeinern, sie zu speichern oder sie für die wiederkehrende Ausführung zu planen.
 
-Eine Anleitung zur Verwendung der Benutzeroberfläche für Kollegen finden Sie im Handbuch zur Benutzeroberfläche für Kollegen [1}.](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)
+Eine Anleitung zur Verwendung der Benutzeroberfläche für Kollegen finden Sie im Handbuch zur Benutzeroberfläche für Kollegen [1&rbrace;.](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)
 
 ## Unterstützte Funktionen {#supported-capabilities}
 
