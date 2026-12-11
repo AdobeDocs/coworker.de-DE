@@ -4,9 +4,9 @@ title: Chat-Workflows für Kollegen
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 9%
 ---
 # Chat-Workflows für Kollegen {#use-cases}
@@ -36,9 +36,9 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agentenfunktionen in AEM: Markenerlebnis - Erlebnisproduktion - Sites](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
+* [Agentenfunktionen in AEM: Markenerlebnis - Erlebnisproduktion - Sites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
 
-* [Agentenfunktionen in AEM: Markenerlebnis - Erlebnisproduktion - Forms](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
+* [Agentenfunktionen in AEM: Markenerlebnis - Erlebnisproduktion - Forms](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
 
 ### Entwicklung
 
@@ -53,7 +53,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agentenfunktionen in AEM: Markenerlebnis - Entwicklung](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
+* [Agentenfunktionen in AEM: Markenerlebnis - Entwicklung](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
 ### Onboarding
 
@@ -66,7 +66,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agenturfunktionen in AEM: Markenerlebnis - Onboarding](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
+* [Agenturfunktionen in AEM: Markenerlebnis - Onboarding](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
 
 ## Inhaltsratgeber
 
@@ -81,7 +81,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agentenfunktionen in AEM: Content Advisor - Content Discovery](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
+* [Agentenfunktionen in AEM: Content Advisor - Content Discovery](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
 
 ### Inhaltsoptimierung
 
@@ -93,7 +93,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agentenfunktionen in AEM: Inhaltsberater - Inhaltsoptimierung](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
+* [Agentenfunktionen in AEM: Inhaltsberater - Inhaltsoptimierung](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
 
 ## Marken-Governance
 
@@ -106,7 +106,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 
 **Verwandte Informationen**
 
-* [Agentenfunktionen in AEM: Markenverwaltung](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
+* [Agentenfunktionen in AEM: Markenverwaltung](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
 
 ## Dateneinblicke
 
@@ -131,6 +131,7 @@ Im Coworker Chat können Sie Ihre [!DNL Experience Platform]-Daten mit natürlic
 | Workflow | Beschreibung | Skills | Anwendung | Beispiel-Prompts |
 | --- | --- | --- | --- | --- |
 | [Zielgruppen aus natürlicher Sprache erstellen](audiences/create-audience-from-natural-language.md) | Orchestrieren Sie die schrittweise Zielgruppenerstellung mit Benutzerzustimmung in jeder Phase. Dies umfasst sowohl B2C- als auch B2B-Zielgruppen. | `audience-creation-flow` | Real-Time CDP | „Erstellen Sie eine Zielgruppe von Benutzern, die in den letzten 30 Tagen gekauft haben“ <br> „Erstellen Sie ein Segment für Mitglieder des Treueprogramms mit hohem Wert in Kalifornien“ |
+| Erstellen einer Zielgruppe mit SQL (eingeschränkte Verfügbarkeit) | Definieren Sie die Zielgruppenzugehörigkeit mit SQL über Data Lake-Datensätze hinweg, schätzen Sie die Zielgruppengröße, erstellen Sie Zielgruppen mit Benutzerzustimmung und planen Sie wiederkehrende Mitgliedschaftsaktualisierungen | <!-- TODO: Confirm skill name --> | Adobe Experience Platform, Real-Time CDP | „Eine Zielgruppe von Kunden erstellen, deren durchschnittlicher Bestellwert in den obersten 10 % ihrer Region liegt“ <br> „Eine Zielgruppe von Kunden erstellen, die in den letzten 90 Tagen, aber nicht in den letzten 30 Tagen gekauft haben“ <br> „Diese Zielgruppe jeden Montag aktualisieren“ |
 | Erstellen von PQL-Definitionen | Zusammenstellen von Zielgruppendefinitionen aus XDM-Eigenschaften, Verhaltensereignissen oder vorhandenen Zielgruppen; Unterstützung von Aggregation und Zeitfenstern | `segment-definition-assembly` | Real-Time CDP | &quot;PQL für Personen erstellen, die mehr als 3 Produkte angesehen, aber nicht gekauft haben“ <br> „Hinzufügen eines 7-Tage-Zeitfensters zu meiner Ereignisbedingung“ |
 | Zielgruppen suchen und finden | Zielgruppen nach ID, Name und semantischer Suche suchen, Duplikate erkennen und Überschneidungen analysieren, Zielgruppen basierend auf der Segmentdefinition finden | `audience-search` | Real-Time CDP | „Alle Loyalitäts-Zielgruppen finden“ <br> „Gibt es ein Duplikat meiner „Holiday Shoppers“-Zielgruppe?“ |
 | Zielgruppengröße schätzen | Schätzen der Profilreichweite für einen PQL-Ausdruck mithilfe der Adobe Experience Platform-Vorschau-API mit Abfrage | `audience-size-estimate` | Real-Time CDP | „Wie groß ist diese Zielgruppe?“ <br> „Geschätzte Reichweite für diesen PQL-Ausdruck“ |
@@ -220,7 +221,7 @@ Verwenden Sie den Kollegen-Chat, um Entscheidungsobjekte in Adobe Journey Optimi
 
 >[!AVAILABILITY]
 >
->Process Manager befindet sich in der **Betaversion**. Weitere Informationen zu Process Manager finden Sie in der [Übersicht über Process Manager](https://experienceleague.adobe.com/de/docs/experience-platform/process-manager/home).
+>Process Manager befindet sich in der **Betaversion**. Weitere Informationen zu Process Manager finden Sie in der [Übersicht über Process Manager](https://experienceleague.adobe.com/en/docs/experience-platform/process-manager/home).
 
 | Workflow | Beschreibung | Skills | Anwendung | Beispiel-Prompts |
 | --- | --- | --- | --- | --- |
@@ -307,8 +308,8 @@ Verwenden Sie den Coworker Chat, um Sendungen zu finden und zu aktualisieren, As
 **Verwandte Informationen**
 
 * [Erste Schritte mit Adobe Campaign](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/get-started){target="_blank"} bietet einen Überblick über Adobe Campaign v8.
-* [Die Arbeit mit KI](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/ai-features){target="_blank"} bietet einen Überblick über Mitarbeiter und verfügbare Fähigkeiten in Adobe Campaign v8.
-* [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/ai-features){target="_blank"} erklärt, wie Sie einen Kollegen aus Campaign Web öffnen, und listet vorgeschlagene Eingabeaufforderungen auf.
+* [Die Arbeit mit KI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} bietet einen Überblick über Mitarbeiter und verfügbare Fähigkeiten in Adobe Campaign v8.
+* [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} erklärt, wie Sie einen Kollegen aus Campaign Web öffnen, und listet vorgeschlagene Eingabeaufforderungen auf.
 
 ## Optimierung
 
@@ -358,7 +359,7 @@ Verwenden Sie den Kollegen-Chat, um Experimente zu durchsuchen, zu analysieren u
 | Auflösung und Verknüpfung von Entitäten | Verwenden Sie die semantische und lexikalische Suche, um Entitätsbezeichnungen in tatsächliche Experience Platform-Entitäten aufzulösen und XDM-Felder zu erkennen | `entity-linking` | Adobe Experience Platform | „Resolve &#39;Holiday Shoppers&#39; to a actual audience“ <br> „Find me fields related to purchase history“ |
 | Benutzerdefinierte Fähigkeiten verwalten | Speichern, Ändern oder Löschen von benutzereigenen wiederverwendbaren Fähigkeiten, die sitzungsübergreifend bestehen bleiben | `manage-skill` | Alle infrage kommenden Anträge | „Diesen Workflow als Qualifikation speichern“ <br> „Meine wöchentlichen Berichtsqualifikationen löschen“ <br> „Diese Qualifikation wiederverwendbar machen“ |
 | Überwachen von Streaming-Kapazität und Sicherheitslücken | Überprüfen Sie die aktuelle und frühere Streaming-Nutzung, -Kapazität und den Status der Unterbrechung in allen Sandboxes | `observability-streaming-capacity`, `observability-streaming-usage`, `observability-capacity-breaches` | Adobe Experience Platform | „Wie hoch ist meine aktuelle Streaming-Kapazität in meiner aktuellen Sandbox?“ <br> „Überschreitet meine aktuelle Sandbox in der letzten Woche die Kapazitätsbeschränkungen?“ |
-| [Ergebnisse der Konsistenzprüfungen anzeigen](https://experienceleague.adobe.com/de/docs/experience-platform/run-and-operate/health-checks/overview) | Zeigen Sie die neueste Bewertung der Konsistenzprüfung für Ihre Sandbox an, führen Sie eine Fehlerprüfung durch und sehen Sie sich die betroffenen Entitäten an | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | „Was stimmt in meiner Sandbox nicht?“ <br> „Erzählen Sie mir von meiner neuesten Bewertung der Konsistenzprüfung“ <br> „Was sind die Probleme bei der Prüfung der benutzerdefinierten Namespace-Beschreibung?“ |
+| [Ergebnisse der Konsistenzprüfungen anzeigen](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/health-checks/overview) | Zeigen Sie die neueste Bewertung der Konsistenzprüfung für Ihre Sandbox an, führen Sie eine Fehlerprüfung durch und sehen Sie sich die betroffenen Entitäten an | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | „Was stimmt in meiner Sandbox nicht?“ <br> „Erzählen Sie mir von meiner neuesten Bewertung der Konsistenzprüfung“ <br> „Was sind die Probleme bei der Prüfung der benutzerdefinierten Namespace-Beschreibung?“ |
 | Beheben von Problemen mit Konsistenzprüfungen | Beheben Sie gekennzeichnete Identity-Namespaces, Zusammenführungsrichtlinien und Schemaprobleme direkt im Chat mit Ihrer Genehmigung, bevor Änderungen vorgenommen werden | `rao-remediate-identity-namespace-description`, `rao-remediate-merge-policy-duplicate-name`, `rao-remediate-missing-audit-field-group`, `rao-remediate-default-merge-policy-naming` | Adobe Experience Platform | „Identity-Namespace-Beschreibungen korrigieren“ <br> „Doppelte Zusammenführungsrichtlinien-Namen korrigieren“ <br> „Fehlende Überwachungsfeldgruppe in Schemata beheben“ <br> „Standardmäßige Benennung der Zusammenführungsrichtlinie korrigieren“ |
 
 ## Daten-Management
@@ -367,6 +368,7 @@ Verwenden Sie den Kollegen-Chat, um Experimente zu durchsuchen, zu analysieren u
 | --- | --- | --- | --- | --- |
 | [Daten finden, die optimiert oder bereinigt werden sollten](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Verschaffen Sie sich einen Eindruck davon, ob Ihre Erlebnisereignisdaten optimiert werden können, indem Sie Ihre größten, am wenigsten verwendeten oder vergessenen Datensätze als Kandidaten für die Bereinigung oder eine Data-Lake-Aufbewahrungsrichtlinie einblenden | `List datasets` | Adobe Experience Platform | „Ich habe das Gefühl, dass meine Daten optimiert werden können“ <br> „Helfen Sie mir, den Wert meiner Daten zu verstehen“ <br> „Optimieren meiner Sandbox-Daten“ <br> „Bereinigen meiner Sandbox-Datensätze“ |
 | [Untersuchung der Nutzung und Verwaltung der Aufbewahrung für einen Datensatz](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Wenn Sie einen Datensatz gefunden haben, der einen genaueren Blick wert ist, finden Sie heraus, wie aktiv er verwendet wird. Modellieren Sie die Auswirkungen einer potenziellen Data Lake-Aufbewahrungsrichtlinie und legen Sie diese Richtlinie fest, ändern oder entfernen Sie sie, wenn Sie bereit sind, mit Ihrer Überprüfung und Genehmigung, bevor sich etwas ändert | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | „Wie aktiv wird mein Web-Ereignis-Datensatz verwendet?“ <br> „Was wären die Auswirkungen, wenn ich für diesen Datensatz eine Aufbewahrungsfrist von 60 Tagen festlegen würde?“ |
+| [Vorbereiten und Verwalten von Daten mit SQL](./data-management/sql-data-prep.md) | SQL aus natürlicher Sprache generieren, Abfrageergebnisse in der Vorschau anzeigen, vorhandene Abfragen optimieren, SQL-Fehler diagnostizieren und korrigieren und wiederkehrende Abfragen mit Warnhinweisen planen | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | „Schreiben einer SQL-Abfrage zur Zusammenfassung der Kundeninteraktion nach Ereignistyp“ <br> „Optimieren Sie diese Abfrage, ohne die Ergebnisse zu ändern“ <br> „Diagnostizieren und beheben Sie diesen SQL-Fehler“ <br> „Planen Sie die Ausführung dieser Abfrage täglich und benachrichtigen Sie mich, wenn sie fehlschlägt“ |
 
 ## Sandbox-Werkzeuge
 
