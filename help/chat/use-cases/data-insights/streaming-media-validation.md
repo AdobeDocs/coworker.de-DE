@@ -1,9 +1,37 @@
 ---
 title: Validieren der Implementierung von Streaming-Medien mit einem Kollegen
 description: Erfahren Sie, wie die Streaming-Medien-Validierungsfertigkeit eines Mitarbeiters Ihre Konfiguration, Sitzungen und Protokolle überprüft, um zu bestätigen, dass Ihre Implementierung korrekt verfolgt wird.
-source-git-commit: b54085a497ca4bbf0003d5837d816206a4d40396
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23121
+TQID: 'https://experienceleague.adobe.com/SgVOzZ1T6dKZh4NKLsYe-oA47NLZnwTXllNWbOx1f6A'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 31a10710-3859-52ec-a69b-235956be51c2
+    internal-label: Chat
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '1304'
+source-wordcount: '1312'
 ht-degree: 2%
 ---
 
@@ -17,7 +45,7 @@ Wenn Sie das Tracking von Streaming-Medien implementieren oder Fehler beheben, k
 >
 >Beachten Sie Folgendes:
 >
->* Diese Kenntnisse sind Teil eines größeren, optionalen Workflows: benutzerdefinierte Implementierungs- oder Upgrade-Schritte (siehe [Planen der Implementierung mit Coworker](./implementation-guide.md)), Implementierung (siehe [Erstellen einer Implementierungsprüfliste mit Coworker-Projekten](./intelligent-checklist.md)) und Validierung (diese Kenntnisse). Sie brauchen nicht alle drei Stufen zu verwenden. Sie können beispielsweise Ihre Implementierung von Streaming-Medien validieren, ohne jemals einen Plan oder eine Checkliste zu generieren.
+>* Diese Qualifikation ist Teil eines größeren, optionalen Workflows: benutzerdefinierte Implementierungs- oder Upgrade-Schritte (siehe [Implementierung mit einem Kollegen planen](./implementation-guide.md)), Implementierung (siehe [Implementierungs-Checkliste mit Kollegen-Projekten erstellen](./intelligent-checklist.md)) und Validierung (diese Qualifikation). Sie brauchen nicht alle drei Stufen zu verwenden. Sie können beispielsweise Ihre Implementierung von Streaming-Medien validieren, ohne jemals einen Plan oder eine Checkliste zu generieren.
 >* Diese Fähigkeit validiert und diagnostiziert Probleme. Es werden weder die Konfiguration noch die Daten behoben. Verwenden Sie die Ergebnisse als Anleitung für Ihre eigene Behebung.
 
 Diese Kenntnisse verwenden, um:
@@ -33,6 +61,10 @@ Diese Kenntnisse verwenden, um:
   Diese Funktion ist derzeit nur eingeschränkt verfügbar.
 
 * Hier erhalten Sie eine allgemeine Konsistenzprüfung mit einer einzigen Eingabeaufforderung, ohne Sitzungs-ID oder Protokoll erforderlich, die Ihre Konfiguration und eine Stichprobe der letzten Sitzungen aggregiert.
+
+## Planen, Implementieren und Validieren einer Implementierung von Streaming-Medien
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
 
 ## Voraussetzungen
 
@@ -54,24 +86,24 @@ Für einen Konfigurationsaudit oder eine allgemeine Konsistenzprüfung ist keine
 
 Bevor Sie diese Fähigkeit verwenden, beachten Sie Folgendes:
 
-* **Nur Diagnose**: Diese Fähigkeit behebt weder Ihre Konfiguration noch Ihre Daten. Es identifiziert Probleme; Sie nehmen die Änderung vor.
-* **Nur Streaming-Medien**: Diese Qualifikation umfasst Implementierungen von Streaming-Medien auf der Edge Network. Nicht-Medien-Datensätze und standardmäßige Web- oder App-Analytics-Implementierungen werden von anderen Validierungsfähigkeiten von Mitarbeitern abgedeckt.
-* **Nur On-Demand**: Diese Fähigkeit bietet keine Echtzeit- oder kontinuierliche Überwachung. Führen Sie sie aus, wenn Sie eine Prüfung wünschen, anstatt als laufende Warnhinweise.
-* **Keine integrierte Crawler**: Mit dieser Fähigkeit wird Ihre Site oder Ihr Programm nicht für Sie crawlen. Wenn Sie die Abdeckung wie crawlen überprüfen möchten, stellen Sie die Crawler- oder Headless-Browser-Ausgabe als Beweis bereit.
+* **Nur Diagnose**: Diese Qualifikation behebt weder Ihre Konfiguration noch Ihre Daten. Es identifiziert Probleme; Sie nehmen die Änderung vor.
+* **Nur Streaming-Medien**: Diese Qualifikation deckt Implementierungen von Streaming-Medien auf der Edge Network ab. Nicht-Medien-Datensätze und standardmäßige Web- oder App-Analytics-Implementierungen werden von anderen Validierungsfähigkeiten von Mitarbeitern abgedeckt.
+* **Nur On-Demand**: Diese Qualifikation bietet keine Echtzeit- oder kontinuierliche Überwachung. Führen Sie sie aus, wenn Sie eine Prüfung wünschen, anstatt als laufende Warnhinweise.
+* **Keine integrierte Crawler**: Mit dieser Fähigkeit wird Ihre Site oder Anwendung nicht für Sie crawlen. Wenn Sie die Abdeckung wie crawlen überprüfen möchten, stellen Sie die Crawler- oder Headless-Browser-Ausgabe als Beweis bereit.
 * Nur **Edge Network-Implementierungen**: Ältere Implementierungspfade für Media SDK und Analytics werden nicht unterstützt.
-* **Umfassendere Funktionen sind noch nicht enthalten**: Für spätere Versionen sind die Validierung von Live-Ereignissen und Heartbeat-Streams, die Validierung von Kunden-Playbooks oder -Szenarien, eine plattformübergreifende historische Dashboard-Datenaggregation und die nachgelagerte Validierung der Real-Time CDP- oder Adobe Journey Optimizer-Aktivierung geplant.
+* **Die umfassenderen Funktionen sind noch nicht enthalten**: Für spätere Versionen sind die Validierung von Live-Ereignissen und Heartbeat-Streams, das Überprüfen von Kunden-Playbooks oder -Szenarien, eine plattformübergreifende historische Dashboard-Datenaggregation und die nachgelagerte Validierung der Real-Time CDP- oder Adobe Journey Optimizer-Aktivierung geplant.
 
 ## Starten einer Validierungssitzung
 
 1. Melden Sie sich bei einem Kollegen an.
 
-1. Wählen Sie **[!UICONTROL Neuer Chat]** aus.
+1. Select **[!UICONTROL Neuer Chat]**.
 
 1. Beschreiben Sie im Textfeld, was Sie validieren möchten. Beispiel:
 
    **Eingabeaufforderung**
 
-   > Überprüfen Sie die #123 der Videositzung.
+   > Validieren der Video-Sitzungs-ID #123.
 
    Ihre Anfrage wird an die Validierungsfertigkeit für Streaming-Medien weitergeleitet, die den entsprechenden Validierungsmodus ausführt.
 
@@ -79,7 +111,7 @@ Bevor Sie diese Fähigkeit verwenden, beachten Sie Folgendes:
 
 ## Validierungsmodus auswählen
 
-Die Validierungsfertigkeit für Streaming-Medien umfasst vier Modi.
+Die Fähigkeit zur Validierung von Streaming-Medien umfasst vier Modi.
 
 ### Konfigurationsprüfung
 
@@ -99,7 +131,7 @@ Beispiel-Eingabeaufforderungen:
 
 Beispiel-Eingabeaufforderungen:
 
-* Überprüfen Sie die #123 der Videositzung.
+* Validieren der Video-Sitzungs-ID #123.
 * Warum wird die Sitzung abc-123 nicht in Customer Journey Analytics angezeigt?
 * Vergleichen Sie Sitzung XYZ zwischen dem Datensatz und der Customer Journey Analytics-Datenansicht.
 
@@ -129,11 +161,11 @@ Beispiel-Eingabeaufforderungen:
 
 Jeder Modus gibt Ergebnisse in einem Format zurück, das für Ihre Validierung geeignet ist.
 
-**Ergebnisse der Konfigurationsprüfung**
+**Ergebnisse des Konfigurationsprüfungs**
 
 Eine Per-Hop-Pass/Fail-Scorecard, die Datenstrom, XDM-Schema, Datensatz, Customer Journey Analytics-Datenansicht und Datenvorbereitung oder abgeleitete Feldregeln abdeckt. Coworker identifiziert den ersten fehlgeschlagenen Sprung als wahrscheinliche Grundursache.
 
-**Sitzungs-ID-Validierungsergebnisse**
+**Ergebnisse der Sitzungs-ID-Validierung**
 
 Eine Zusammenfassung nur für Customer Journey Analytics, einschließlich Sitzungs-ID, Inhaltsmetadaten, Zeilenanzahl nach Ereignistyp, Schlüsselmetrikwerten und einer Integritätserklärung. Wenn eine Lücke besteht, identifiziert Coworker, ob es bei der Datensatzaufnahme oder beim Customer Journey Analytics-Zuordnungsschritt passiert ist.
 
@@ -153,7 +185,7 @@ Ein einziger konsolidierter Status mit der Bezeichnung „Konfiguration + verfü
 
 Jeder Modus wird einer dedizierten Engine zugeordnet:
 
-* **Konfigurationsvalidierungs-Engine**: Liest die Konfiguration Ihres Datenstroms, XDM-Schemas, Datensatzes und der Customer Journey Analytics-Datenansicht und wertet sie anhand eines festen Satzes von Checkpoints aus.
-* **Session Cross-Check-Engine**: Bei einer Sitzungs-ID werden Ihr Datensatz und die Customer Journey Analytics-Datenansicht abgefragt, die erwartete Zeilenanzahl und der erwartete Typ für diese Sitzung berechnet und die tatsächlichen Ergebnisse bei jedem Sprung verglichen.
-* **Log Parser und Validator**: Analysiert die hochgeladene Protokoll- oder URL-Liste, rekonstruiert die Anfragesequenz und das Timing und wendet Struktur-, Sequenzierungs- und Netzwerkschichtprüfungen an.
-* **Dashboard Aggregation Engine**: Führt die Konfigurationsvalidierungs-Engine und einen Beispiellauf der Sitzungs-Cross-Check-Engine aus und kombiniert sie in einem einzigen Status, wenn Sie keine Sitzungs-ID, kein Protokoll oder kein Playbook angegeben haben.
+* **Engine zur Konfigurationsvalidierung**: Liest die Konfiguration Ihres Datenstroms, XDM-Schemas, Datensatzes und der Customer Journey Analytics-Datenansicht und wertet sie anhand eines festen Satzes von Checkpoints aus.
+* **Modul zur Überprüfung von Sitzungen**: Gibt eine Sitzungs-ID an, fragt Ihren Datensatz und die Customer Journey Analytics-Datenansicht ab, berechnet die erwartete Zeilenanzahl und den erwarteten Sitzungstyp und vergleicht die tatsächlichen Ergebnisse bei jedem Sprung.
+* **Log-Parser und -Validator**: Analysiert das hochgeladene Protokoll oder die hochgeladene URL-Liste, rekonstruiert die Anfragesequenz und den Zeitpunkt und wendet Struktur-, Sequenzierungs- und Netzwerkschichtprüfungen an.
+* **Dashboard-Aggregations-Engine**: Führt die Konfigurationsvalidierungs-Engine und eine stichprobenweise ausgeführte Ausführung des Sitzungs-Cross-Check-Moduls aus und kombiniert sie in einem einzigen Status, wenn Sie keine Sitzungs-ID, kein Protokoll oder kein Playbook angegeben haben.
