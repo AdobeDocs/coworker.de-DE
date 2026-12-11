@@ -1,9 +1,29 @@
 ---
 title: Erstellen einer Implementierungs-Checkliste in Co-Worker-Projekten
 description: Erfahren Sie, wie Coworker Projects aus Ihrem Plan für Implementierungshandbücher eine vorausgefüllte Implementierungsprüfliste mit Schritten generiert, die Sie zuweisen und verfolgen können.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -17,7 +37,7 @@ Wenn Sie eine Implementierung leiten, technische Schritte ausführen oder nur Ei
 >
 >Beachten Sie Folgendes:
 >
->* Diese Funktion ist Teil eines größeren, optionalen Workflows: Benutzerdefinierte Implementierungs- oder Upgrade-Schritte (siehe [Planen der Implementierung mit Coworker](./implementation-guide.md)), Implementierung (diese Checkliste) und Validierung (z. B. [Validieren des Upgrades von Adobe Analytics auf Customer Journey Analytics](./data-validation-aa-cja.md) oder [Validieren der Implementierung von Streaming Media](./streaming-media-validation.md)). Sie müssen nicht alle drei Schritte verwenden. Für die Erstellung dieser Checkliste ist jedoch ein ausgefüllter Implementierungsplan erforderlich.
+>* Diese Funktion ist Teil eines größeren, optionalen Workflows: Benutzerdefinierte Implementierungs- oder Upgrade-Schritte (siehe [Implementierung mit einem Kollegen planen](./implementation-guide.md)), Implementierung (diese Checkliste) und Validierung (z. B. [Upgrade von Adobe Analytics auf Customer Journey Analytics validieren](./data-validation-aa-cja.md) oder [Implementierung von Streaming-Medien validieren](./streaming-media-validation.md)). Sie müssen nicht alle drei Schritte verwenden. Für die Erstellung dieser Checkliste ist jedoch ein ausgefüllter Implementierungsplan erforderlich.
 >* Schritte, die Coworker ausführt oder bei denen Coworker automatisch helfen, umfassen ein Konfidenz- oder Überprüfungssignal. Überprüfen Sie diese Schritte, bevor Sie sie als abgeschlossen markieren - Coworker zeigt keine automatisierten Ergebnisse als verifizierte Tatsache an.
 
 Verwenden Sie diese Checkliste für Folgendes:
@@ -32,6 +52,9 @@ Verwenden Sie diese Checkliste für Folgendes:
 
 * Führen Sie Validierungs-Gates für Schritte ein, die genehmigt werden müssen, bevor Ihr Team fortfährt.
 
+## Planen einer Customer Journey Analytics-Implementierung: Schrittweiser Plan
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Voraussetzungen
 
@@ -41,7 +64,7 @@ Verwenden Sie diese Checkliste für Folgendes:
 
 Um eine Checkliste für die Implementierung zu erstellen, benötigen Sie Folgendes:
 
-* Eine fertige Konversation mit dem Implementierungshandbuch für Ihren Produktpfad. Siehe [Planen der Implementierung mit Coworker](./implementation-guide.md). Coworker wandelt diesen Plan mithilfe eines vordefinierten Playbooks automatisch in ein Coworker-Projekt um - Sie müssen nichts selbst exportieren.
+* Eine fertige Konversation mit dem Implementierungshandbuch für Ihren Produktpfad. Siehe [Implementierung mit Kollegen planen](./implementation-guide.md). Coworker wandelt diesen Plan mithilfe eines vordefinierten Playbooks automatisch in ein Coworker-Projekt um - Sie müssen nichts selbst exportieren.
 
 * Zugriff auf Mitarbeiter-Projekte in Ihrer Organisation.
 
@@ -49,9 +72,9 @@ Um eine Checkliste für die Implementierung zu erstellen, benötigen Sie Folgend
 
 Beachten Sie Folgendes, bevor Sie diese Funktion verwenden:
 
-* **Ist nicht Besitzer des Handbuchinhalts**: Diese Funktion nutzt Pläne aus den Fähigkeiten des Implementierungshandbuchs. Es erstellt und verwaltet diese zugrunde liegenden Inhalte nicht.
+* **Besitzt den Handbuchinhalt nicht**: Diese Funktion nutzt Pläne aus den Fähigkeiten des Implementierungshandbuchs. Es erstellt und verwaltet diese zugrunde liegenden Inhalte nicht.
 * **Das Synchronisierungsverhalten ist noch nicht vollständig definiert**: Die Checkliste soll mit Aktualisierungen Ihres Implementierungshandbuch-Plans synchronisiert bleiben, der genaue Synchronisierungsmechanismus wird jedoch noch definiert. Wenn Ihre Implementierung einen langen Zeitraum umfasst, suchen Sie manuell nach Updates für den Guide-Plan .
-* **Erfordert**-Projekte: Diese Funktion hängt davon ab, ob die Plattform „Mitarbeiter-Projekte“ in Ihrer Organisation verfügbar ist.
+* **Kooperationsprojekte erforderlich**: Diese Funktion hängt davon ab, dass die Plattform für Kooperationsprojekte in Ihrer Organisation verfügbar ist.
 
 ## Checkliste erstellen
 
@@ -59,9 +82,9 @@ Beachten Sie Folgendes, bevor Sie diese Funktion verwenden:
 
 1. Melden Sie sich bei einem Kollegen an.
 
-1. Wählen [!UICONTROL **Projekte**] in der Navigationsleiste aus.
+1. Select [!UICONTROL **Projekte**] in der Navigationsleiste.
 
-1. Wählen Sie [!UICONTROL **Neues Projekt**] und dann das vordefinierte Playbook aus, das Ihrem Implementierungshandbuch-Plan entspricht.
+1. Select [!UICONTROL **Neues Projekt**], dann das vordefinierte Playbook auswählen, das Ihrem Implementierungshandbuch entspricht.
 
    Ein Mitarbeiter wandelt Ihren Plan in ein Projekt um, das mit den für Ihren Pfad sortierten Schritten vorausgefüllt ist.
 
