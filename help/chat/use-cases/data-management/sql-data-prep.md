@@ -31,7 +31,7 @@ Sie können die Datensätze identifizieren, die Sie in Ihrer Anfrage verwenden m
 
 Nachdem ein Mitarbeiter die SQL generiert oder aktualisiert hat, können Sie die Konversation fortsetzen, um eine Vorschau der Ergebnisse anzuzeigen, die Abfrage zu verfeinern, sie zu speichern oder sie für die wiederkehrende Ausführung zu planen.
 
-Eine Anleitung zur Verwendung der Benutzeroberfläche für Kollegen finden Sie im Handbuch zur Benutzeroberfläche für Kollegen [1&rbrace;.](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)
+Eine Anleitung zur Verwendung der Benutzeroberfläche für Kollegen finden Sie im Handbuch zur Benutzeroberfläche für Kollegen [1&rbrace;.](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide)
 
 ## Unterstützte Funktionen {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Sie können zum Beispiel:
 
 Mitarbeiter können Folgefragen stellen, wenn zusätzliche Informationen erforderlich sind, z. B. um den entsprechenden Datensatz zu identifizieren oder die Zeitzone für einen Zeitplan zu bestätigen.
 
-Eine Abfragevorschau gibt bis zu fünf Zeilen zurück. Informationen zum Ausführen von Abfragen und zum Arbeiten mit Abfragen direkt in Experience Platform finden Sie im Handbuch zur Benutzeroberfläche des Abfrage-Editors [.](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
+Eine Abfragevorschau gibt bis zu fünf Zeilen zurück. Informationen zum Ausführen von Abfragen und zum Arbeiten mit Abfragen direkt in Experience Platform finden Sie im Handbuch zur Benutzeroberfläche des Abfrage-Editors [.](https://experienceleague.adobe.com/de/docs/experience-platform/query/ui/user-guide)
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Wenn die bereitgestellte Abfrage bereits optimiert wurde, kann ein Mitarbeiter f
 
 Die über die SQL-Authoring-Funktion generierte SQL ist bereits optimiert. Es ist nicht erforderlich, neu generierte SQL zur Optimierung separat einzureichen.
 
-Informationen zur SQL-Syntax und zu unterstützten Befehlen finden Sie in der [SQL-Referenz zum Abfrage-Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview).
+Informationen zur SQL-Syntax und zu unterstützten Befehlen finden Sie in der [SQL-Referenz zum Abfrage-Service](https://experienceleague.adobe.com/de/docs/experience-platform/query/sql/overview).
 
 ### SQL-Fehler diagnostizieren und beheben {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Nachdem Sie die erforderlichen Zeitplandetails bestätigt haben, gibt der Mitarb
 
 ![Antwort eines Kollegen, die eine geplante SQL-Abfrage bestätigt, einschließlich der gespeicherten Vorlage, des Zeitplans, der Zeitzone, des Enddatums, des Zeitplanstatus und des Fehlerwarnhinweises.](../../assets/sql-data-prep/schedule-query.png)
 
-Detaillierte Informationen zu Abfragezeitplänen, Wiederholungseinstellungen, Ausgabedatensätzen und Warnhinweisen finden Sie unter [Abfragezeitpläne](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules).
+Detaillierte Informationen zu Abfragezeitplänen, Wiederholungseinstellungen, Ausgabedatensätzen und Warnhinweisen finden Sie unter [Abfragezeitpläne](https://experienceleague.adobe.com/de/docs/experience-platform/query/ui/query-schedules).
 
 ## Nächste Schritte {#next-steps}
 
@@ -171,6 +171,6 @@ Detaillierte Informationen zu Abfragezeitplänen, Wiederholungseinstellungen, Au
 Weitere Informationen zu den zugrunde liegenden Funktionen von Data Distiller und Query Service finden Sie in den folgenden Handbüchern:
 
 - [Übersicht über Data Distiller](https://experienceleague.adobe.com/de/docs/experience-platform/query/data-distiller/overview)
-- [Handbuch zur Benutzeroberfläche des Abfrage-Editors](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [Abfragepläne](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [SQL-Referenz für Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [Handbuch zur Benutzeroberfläche des Abfrage-Editors](https://experienceleague.adobe.com/de/docs/experience-platform/query/ui/user-guide)
+- [Abfragepläne](https://experienceleague.adobe.com/de/docs/experience-platform/query/ui/query-schedules)
+- [SQL-Referenz für Query Service](https://experienceleague.adobe.com/de/docs/experience-platform/query/sql/overview)
