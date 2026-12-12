@@ -31,7 +31,7 @@ Verwenden Sie einfache Eingabeaufforderungen, um mit CX Enterprise Coworker Hera
 ## Siehe auch
 
 - [Journey Agent](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent) für andere AJO-KI-Funktionen, die über den Coworker Chat verfügbar sind, wie z. B. die Erstellung, Analyse und Simulation von Journey.
-- [Challenge-Management für Treueprogramme](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"} in der Dokumentation zu Adobe Journey Optimizer.
-- [Treueeinblicke](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-data-insight){target="_blank"} in der Adobe Journey Optimizer-Dokumentation zur Abfrage von Treuepunkten, Ebenen und Umsatzmetriken.
-- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
+- [Challenge-Management für Treueprogramme](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"} in der Dokumentation zu Adobe Journey Optimizer.
+- [Treueeinblicke](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-data-insight){target="_blank"} in der Adobe Journey Optimizer-Dokumentation zur Abfrage von Treuepunkten, Ebenen und Umsatzmetriken.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#loyalty)

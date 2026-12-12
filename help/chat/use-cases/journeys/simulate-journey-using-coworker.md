@@ -34,6 +34,6 @@ Verwenden Sie den -Mitarbeiter, um eine Adobe Journey Optimizer-Journey mit auto
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey: Journey-Simulation](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-simulation){target="_blank"}, mit wichtigen Anwendungsfällen und Einschränkungen für die Simulation von Journey mit Kollegen.
-- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Simulation](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-simulation){target="_blank"}, mit wichtigen Anwendungsfällen und Einschränkungen für die Simulation von Journey mit Kollegen.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)

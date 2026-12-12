@@ -21,6 +21,6 @@ Erfahren Sie, wie Sie mit Coworker Versionen einer Adobe Journey Optimizer-Journ
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey: Journey-Tools](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-tools){target="_blank"} für den Anwendungsfall „Versionsvergleich“ und Beispielaufforderungen.
-- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Tools](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-tools){target="_blank"} für den Anwendungsfall „Versionsvergleich“ und Beispielaufforderungen.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)
