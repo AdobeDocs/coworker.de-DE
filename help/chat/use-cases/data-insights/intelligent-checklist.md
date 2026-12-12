@@ -54,7 +54,7 @@ Verwenden Sie diese Checkliste für Folgendes:
 
 ## Planen einer Customer Journey Analytics-Implementierung: Schrittweiser Plan
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510427/?captions=ger&learn=on&enablevpops)
 
 ## Voraussetzungen
 
