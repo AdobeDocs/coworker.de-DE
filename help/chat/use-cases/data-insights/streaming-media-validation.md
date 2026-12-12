@@ -64,7 +64,7 @@ Diese Kenntnisse verwenden, um:
 
 ## Planen, Implementieren und Validieren einer Implementierung von Streaming-Medien
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510450/?captions=ger&learn=on&enablevpops)
 
 ## Voraussetzungen
 
