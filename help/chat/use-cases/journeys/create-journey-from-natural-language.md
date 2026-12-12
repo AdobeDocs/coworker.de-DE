@@ -27,7 +27,7 @@ Beschreiben Sie die Journey, die Sie erstellen möchten, und Coworker entwirft s
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey: Journey-Erstellung](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, auffordernden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
-- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Erstellung](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, auffordernden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Journey Agent](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent#journey-create), die zugrunde liegende KI-Funktion, die die Journey-Erstellung im Coworker Chat ermöglicht.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)

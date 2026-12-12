@@ -22,7 +22,7 @@ Erfahren Sie, wie Adobe CX Enterprise Coworker dabei hilft, ein Marketing-Ziel i
 
 ## Siehe auch
 
-- [Mitarbeiter für Journey: Journey-Erstellung](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, auffordernden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
-- [Mitarbeiter für JourneyS: Kanalinhalt erstellen](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#channel-content-create){target="_blank"}, um kanalspezifischen Nachrichteninhalt in Adobe Journey Optimizer zu generieren.
-- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
+- [Mitarbeiter für Journey: Journey-Erstellung](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"} mit wichtigen Anwendungsfällen, auffordernden Best Practices und umfassenden Kenntnissen zum Erstellen von Journey in Adobe Journey Optimizer.
+- [Mitarbeiter für JourneyS: Kanalinhalt erstellen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/journeys-coworker-skills#channel-content-create){target="_blank"}, um kanalspezifischen Nachrichteninhalt in Adobe Journey Optimizer zu generieren.
+- [Mitarbeiterqualifikationen für Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, eine Übersicht über Mitarbeiterqualifikationen in Journey Optimizer.
 - [Weitere Workflows für den Coworker-Chat](../workflows.md#journeys)
