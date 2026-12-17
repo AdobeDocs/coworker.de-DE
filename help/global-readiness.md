@@ -4,10 +4,10 @@ description: Erfahren Sie mehr über Sprachunterstützung und globale Bereitscha
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: ht
-source-wordcount: '1313'
-ht-degree: 100%
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
+workflow-type: tm+mt
+source-wordcount: '1325'
+ht-degree: 95%
 ---
 
 # Globale Bereitschaft {#global-readiness}
@@ -71,7 +71,7 @@ Verwenden Sie die Benutzeroberfläche und unterhalten Sie sich mit Coworker Chat
 - Japanisch
 - Koreanisch
 
-Die Inhaltslokalisierung verfügt über eine eigene [Liste unterstützter Sprachen](#supported-translation-languages). Coworker prüft unterstützte Übersetzungspaare und Gebietsschemavarianten, wenn Sie eine Übersetzung anfordern.
+Die Inhaltslokalisierung verfügt über eine eigene [Liste unterstützter Sprachen](#supported-translation-languages). Wenn Sie eine Übersetzung anfordern, prüft ein Mitarbeiter unterstützte Quell- und Zielsprachenpaare und Gebietsschema-Varianten.
 
 ## Sprachverhalten bei Konversationen {#conversation-language-behavior}
 
@@ -109,7 +109,7 @@ Verwenden Sie eine Sprache aus der Liste unterstützter Sprachen, wenn Sie mit C
 
 Verwenden Sie die Inhaltslokalisierung, um Text und Rich-Text in eine oder mehrere Sprachen zu übersetzen, indem Sie Ihre Anfrage in Alltagssprache formulieren. Ihre Übersetzungen können Stimme, Ton und die genehmigte Terminologie Ihrer Marke widerspiegeln. Jede Übersetzung enthält eine Qualitätsbewertung, die Ihnen die Überprüfung erleichtert. Übersetzungen sind erst endgültig, wenn Sie sie angenommen haben.
 
-Sie können in einer Konversation mehrere Zielsprachen anfordern. Coworker prüft die Sprachpaare und bittet um Klärung, wenn eine Zielsprache mehrere Varianten aufweist.
+Sie können in einer Konversation mehrere Zielsprachen anfordern. Ein Mitarbeiter prüft die Quell- und Zielsprachenpaare und bittet um Klarstellung, wenn eine Zielsprache mehrere Varianten aufweist.
 
 ### Unterstützte Übersetzungssprachen {#supported-translation-languages}
 
@@ -137,7 +137,7 @@ Der Skill für die Inhaltslokalisierung unterstützt die folgenden 21 Sprachen.
 - Türkisch
 - Ukrainisch
 
-Diese Liste gilt für die Inhaltslokalisierung und nicht für die Produktoberfläche oder für Konversationen in Coworker Chat. Coworker prüft vor der Übersetzung, ob die von Ihnen angeforderten Sprachpaare unterstützt werden.
+Diese Liste gilt für die Inhaltslokalisierung und nicht für die Produktoberfläche oder für Konversationen in Coworker Chat. Ein Mitarbeiter prüft vor der Übersetzung, ob die von Ihnen gewünschten Sprachenpaare aus Ausgangs- und Zielsprache unterstützt werden.
 
 ### Lokalisierungsprofile {#localization-profiles}
 
@@ -205,7 +205,7 @@ Geben Sie Ihren Quellinhalt und die Zielsprachen an, wählen Sie aus, wie übers
 
 1. Überprüfen Sie die Quellsprache und die Zielvarianten und beantworten Sie etwaige Rückfragen.
 
-   Coworker prüft vor dem Übersetzen, ob die Sprachpaare unterstützt werden.
+   Ein Mitarbeiter prüft vor der Übersetzung, ob die Paare aus Ausgangs- und Zielsprache unterstützt werden.
 
 1. Teilen Sie Coworker mit, ob ein **[!UICONTROL Lokalisierungsprofil]** angewendet oder ohne Profil übersetzt werden soll.
 

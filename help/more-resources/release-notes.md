@@ -4,10 +4,10 @@ description: Erfahren Sie mehr über Versionen und Funktionsaktualisierungen in 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 79%
+source-wordcount: '226'
+ht-degree: 75%
 ---
 # Versionshinweise {#release-notes}
 
@@ -29,7 +29,7 @@ Verwenden Sie Coworker in Ihrer unterstützten Sprache und übersetzen Sie Inhal
 
 | Funktion | Beschreibung |
 | --- | --- |
-| Globale Bereitschaft | Verwenden Sie ein lokalisiertes Produkterlebnis, kommunizieren Sie mit Coworker Chat in unterstützten Sprachen und übersetzen Sie Text und Rich-Text. Zu den Oberflächen- und Konversationssprachen gehören Englisch, Spanisch, Französisch, Deutsch, Italienisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Japanisch und Koreanisch. Der Skill für die Inhaltslokalisierung unterstützt 21 Sprachen, die unter [unterstützte Übersetzungssprachen](/help/global-readiness.md#supported-translation-languages) aufgeführt sind. Coworker prüft vor dem Übersetzen die unterstützten Übersetzungspaare. Details zum Zugriff finden Sie unter [Sprachverfügbarkeit](/help/global-readiness.md#language-availability). Erfahren Sie mehr über die [globale Bereitschaft](/help/global-readiness.md). |
+| Globale Bereitschaft | Verwenden Sie ein lokalisiertes Produkterlebnis, kommunizieren Sie mit Coworker Chat in unterstützten Sprachen und übersetzen Sie Text und Rich-Text. Zu den Oberflächen- und Konversationssprachen gehören Englisch, Spanisch, Französisch, Deutsch, Italienisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Japanisch und Koreanisch. Der Skill für die Inhaltslokalisierung unterstützt 21 Sprachen, die unter [unterstützte Übersetzungssprachen](/help/global-readiness.md#supported-translation-languages) aufgeführt sind. Vor der Übersetzung prüft ein Mitarbeiter die unterstützten Sprachenpaare aus Ausgangs- und Zielsprache. Details zum Zugriff finden Sie unter [Sprachverfügbarkeit](/help/global-readiness.md#language-availability). Erfahren Sie mehr über die [globale Bereitschaft](/help/global-readiness.md). |
 
 ## Zentrale Versionshinweise zu CX Enterprise {#cx-enterprise-release-notes}
 
