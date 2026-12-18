@@ -1,7 +1,7 @@
 ---
 title: Verwalten von Guthaben in Kollegen
 description: Erfahren Sie, wie Sie die Kreditnutzung anzeigen, monatliche Kreditlimits für Benutzende festlegen und Warnhinweise in Adobe CX Enterprise Coworker verstehen. Überwachen Sie den Verbrauch und kontrollieren Sie die Ausgaben für Ihr Unternehmen.
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,10 +13,10 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
 workflow-type: tm+mt
-source-wordcount: '1462'
-ht-degree: 0%
+source-wordcount: '1436'
+ht-degree: 1%
 ---
 <!--
 DRAFT. Sources: product demo transcript and the Monetization PRD (December release).
@@ -48,7 +48,7 @@ Benutzer, die keine Administratoren sind, sehen keine **[!UICONTROL Admin-Einste
 
 ## Funktionsweise des Kreditmanagements {#how-credits-work}
 
-Jede Organisation verfügt über eine Gesamtzahl von Lizenzgutschriften für die Vertragslaufzeit. Mitarbeiter verwenden Guthaben so, wie Leute es verwenden. Das Kreditmanagement bietet den Administratoren die folgenden Kontrollen:
+Jede Organisation verfügt über eine Gesamtzahl von Lizenzgutschriften für den jährlichen Lizenzzeitraum. Mitarbeiter verwenden Guthaben so, wie Leute es verwenden. Das Kreditmanagement bietet den Administratoren die folgenden Kontrollen:
 
 * **Sichtbarkeit:** Sehen Sie sich die lizenzierten, verbrauchten und verfügbaren Credits für Ihr Unternehmen, die Nutzung im Zeitverlauf und die Nutzung für jeden Benutzer an.
 * **Limits:** Legen Sie für jeden Benutzer ein monatliches Kreditlimit fest.
@@ -63,35 +63,37 @@ Grenzwerte sind standardmäßig deaktiviert. Bis zum Festlegen eines Limits änd
 1. Öffnen Sie das Profilmenü und klicken Sie auf **[!UICONTROL Admin-Einstellungen]**.
 1. Klicken Sie auf **[!UICONTROL Guthaben]**.
 
-   Die Seite **[!UICONTROL Guthaben]** wird mit zwei Registerkarten geöffnet: **[!UICONTROL Übersicht]** und **[!UICONTROL Kreditnutzung]**.
+   Die Seite **[!UICONTROL Guthaben]** wird mit zwei Registerkarten geöffnet: **[!UICONTROL Übersicht]** und **[!UICONTROL Zuteilungen]**.
 
    <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Kreditnutzung anzeigen {#view-credit-usage}
 
-Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und für jeden Benutzer zu überwachen. Nutzungsdaten werden innerhalb von vier Stunden aktualisiert, sodass die neueste Aktivität möglicherweise noch nicht angezeigt wird.
+Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und für jeden Benutzer zu überwachen. Nutzungsdaten werden innerhalb von zwei Stunden aktualisiert, sodass die neueste Aktivität möglicherweise noch nicht angezeigt wird.
 
 1. [Kreditverwaltung öffnen](#open-credit-management).
 
-   ![Seite „Guthaben“ mit Informationen zur Vertragsnutzung, zur Nutzung für den ausgewählten Zeitraum und zu Nutzungsdiagrammen.](./assets/credits-overview.png)
+   ![Seite „Guthaben“ mit den für den ausgewählten Zeitraum verwendeten Guthaben, der Nutzung für den ausgewählten Zeitraum und den Nutzungsdiagrammen.](./assets/credits-overview.png)
 
-1. Klicken Sie auf **[!UICONTROL Übersicht]**.
+1. Klicken Sie auf der Seite [!UICONTROL Credits] auf **[!UICONTROL Übersicht]**.
 1. Select : ein Gruppierungstyp aus dem ersten Dropdown-Menü, z. B. **[!UICONTROL Monat]**.
 1. Verwenden Sie die Pfeile oder das zweite Dropdown-Menü, um einen Punkt zu Select.
 
    Alle Daten werden in UTC angegeben. Auf der Seite wird das Datum angezeigt, an dem die Daten durchlaufen werden.
 
-1. Überprüfen Sie **[!UICONTROL Vertragsnutzung]**, die Ihre Nutzung für die gesamte Vertragslaufzeit anzeigt.
+1. Verwendete **[!UICONTROL Guthaben]** und den daneben oder darunter angezeigten Datumsbereich prüfen, der die Nutzung für den ausgewählten Zeitraum anzeigt. Beispielsweise **[!UICONTROL verwendete Credits ・ 1. Dezember - 18. Dezember]**.
 
-   * Eine Fortschrittsleiste zeigt die Guthaben an, die von Ihren gesamten Vertragskrediten verwendet wurden, z. B. 3.297 von 40.000 verwendeten Credits (8 %), und die verbleibenden Credits.
+   * Eine Fortschrittsleiste zeigt die Guthaben, die von den jährlichen Gesamtlizenzguthaben verwendet wurden, sowie die verbleibenden Guthaben an.
    * Ein Statusindikator zeigt an, ob Sie sich innerhalb Ihres Limits befinden, z. B. **[!UICONTROL innerhalb des Limits]**.
    * Die Datenquelle (**[!UICONTROL Lizenznutzung]**) und das Datum und die Uhrzeit der letzten Aktualisierung werden unter der Fortschrittsleiste angezeigt.
 
 1. Überprüfen Sie die Zusammenfassungskarten für den ausgewählten Zeitraum.
 
-   * **[!UICONTROL Gutschriften aus Verträgen]** zeigt die in Ihrem Vertrag enthaltenen Gutschriften mit dem Start- und Enddatum der Vertragslaufzeit an.
-   * **[!UICONTROL Verwendet]** zeigt die im ausgewählten Zeitraum verwendeten Credits mit einem Vergleich zum vorherigen Zeitraum an.
-   * **[!UICONTROL Rest]** zeigt die Guthaben an, die in Ihrem Vertrag verbleiben, einschließlich der täglichen durchschnittlichen Nutzung für den ausgewählten Zeitraum.
+   * In der Ansicht **[!UICONTROL Monat]** ist die zweite Karte **[!UICONTROL Gleichmäßige monatliche Aufteilung]**. Es zeigt den empfohlenen, sogar monatlichen Betrag an, der sich aus Ihren jährlichen Lizenzgutschriften ergibt. Dieser Betrag ist ein Vorschlag, kein Limit.
+   * **[!UICONTROL Verwendet]** zeigt die im ausgewählten Zeitraum verwendeten Credits mit einem Vergleich zum vorherigen Zeitraum an. In der Ansicht **[!UICONTROL Jahr]** zeigt diese Karte auch die tägliche durchschnittliche Nutzung an.
+   * In der Ansicht **[!UICONTROL Monat]** zeigt **[!UICONTROL Verbleibend in diesem Monat]** die Credits an, die im ausgewählten Monat verbleiben.
+
+   Kredite werden jährlich lizenziert. In den Ansichten **[!UICONTROL Monat]** und **[!UICONTROL Quartal]** erklärt ein Banner, dass der monatliche Betrag eine gerade Aufteilung ist und nur ein Vorschlag, keine Beschränkung darstellt. Verwenden Sie das Banner, um den verbleibenden Betrag für den ausgewählten Zeitraum zu interpretieren. Es stellt kein Kreditlimit dar.
 
    Am Jahrestag des Lizenzstartdatums zurückgesetzte verbrauchte Gutschriften. Nicht verwendete Guthaben werden nicht übertragen.
 
@@ -99,11 +101,11 @@ Verwenden Sie die Nutzungsansicht, um den Verbrauch für Ihr Unternehmen und fü
 
    * **[!UICONTROL Kumulative Nutzung]** zeigt die laufenden Gesamtkredite an, die im ausgewählten Zeitraum verwendet wurden.
    * **[!UICONTROL Tägliche Nutzung]**: Zeigt die Guthaben an, die jeden Tag im ausgewählten Zeitraum verwendet werden. Eine gestrichelte Linie zeigt den täglichen Durchschnitt an.
-   * **[!UICONTROL Monatssummen]** zeigen die Guthaben an, die in jedem Monat der Vertragslaufzeit verwendet werden. Select einen Monat, um es anzuzeigen. Der erste Monat kann nur einen Teil des Monats abdecken, wenn die Vertragslaufzeit zum Teil mitläuft.
+   * **[!UICONTROL Monatssummen]** zeigen die Guthaben an, die in jedem Monat Ihres jährlichen Lizenzzeitraums verwendet werden. Select einen Monat, um es anzuzeigen. Der erste Monat kann nur einen Teil des Monats abdecken, wenn der Lizenzzeitraum teilweise in diesem Monat beginnt.
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. Klicken Sie auf **[!UICONTROL Kreditnutzung]**.
+1. Klicken Sie auf **[!UICONTROL Zuweisungen]**.
 1. Überprüfen Sie die Benutzertabelle.
 
    Auf der Seite werden das Datum, an dem die Nutzung zurückgesetzt wird, sowie das Datum und die Uhrzeit der letzten Aktualisierung der Beschränkungen angezeigt. Die Tabelle enthält die folgenden Spalten.
@@ -130,12 +132,12 @@ Um zu den Limiteinstellungen zu wechseln, klicken Sie auf der Registerkarte **[!
 
 ## Monatliche Kreditlimits festlegen {#set-credit-limits}
 
-Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben jeder Benutzer ausgeben kann. Sie können Beschränkungen für einen Benutzer, eine Auswahl von Benutzern oder alle Benutzer festlegen. Die Limits werden zu Beginn jedes Kalendermonats (UTC) unabhängig von der Vertragslaufzeit zurückgesetzt. Die Registerkarte **[!UICONTROL Kreditnutzung]** zeigt das Datum des nächsten Zurücksetzens an.
+Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben jeder Benutzer ausgeben kann. Sie können Beschränkungen für einen Benutzer, eine Auswahl von Benutzern oder alle Benutzer festlegen. Limits, die zu Beginn jedes Kalendermonats (UTC) zurückgesetzt werden, unabhängig von Ihrem jährlichen Lizenzzeitraum. Die Registerkarte **[!UICONTROL Zuweisungen]** zeigt das Datum des nächsten Zurücksetzens an.
 
 1. [Kreditverwaltung öffnen](#open-credit-management).
-1. Klicken Sie auf **[!UICONTROL Kreditnutzung]**.
+1. Klicken Sie auf **[!UICONTROL Zuweisungen]**.
 
-   ![Registerkarte „Kreditverwendung“ mit der Benutzertabelle und den monatlichen Limits sowie der Schaltfläche „Limit für alle Benutzer festlegen“.](./assets/credit-usage.png)
+   ![Registerkarte „Zuweisungen“ mit der Benutzertabelle und den monatlichen Limits sowie der Schaltfläche „Limit für alle Benutzer festlegen“.](./assets/credits-allocation.png)
 
    In der folgenden Tabelle sind Benutzer und technische (Service-)Konten aufgeführt, die Zugriff auf einen Mitarbeiter haben. Benutzende, die von der Zusammenarbeit blockiert werden, sind nicht berechtigt und erhalten keine Credits.
 
@@ -151,7 +153,6 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
 
 1. Wählen Sie eine der folgenden Optionen aus.
 
-   * **[!UICONTROL Empfohlenes Limit]:** Ein Mitarbeiter berechnet ein monatliches Limit für jede Benutzerin und jeden Benutzer. Weitere Informationen finden Sie unter [Berechnung des vorgeschlagenen Grenzwerts](#suggested-limit).
    * **[!UICONTROL Benutzerdefiniertes Limit]:** Geben Sie die Anzahl der Credits ein, die die ausgewählten Benutzer jeden Monat ausgeben können. Geben Sie beispielsweise 100 ein, um 50 ausgewählte Benutzer auf 100 Credits pro Monat zu begrenzen. Geben Sie 0 ein, damit ein Benutzer einen Kollegen öffnen kann, ihn jedoch daran hindert, Eingabeaufforderungen zu senden.
    * **[!UICONTROL Keine Beschränkung]:** Nehmen Sie die ausgewählten Benutzer von der Beschränkung aus. Ihre Verwendung wird weiterhin verfolgt. Verwenden Sie diese Option für Benutzer, die untersuchen müssen, was Kollegen tun können, z. B. Führungskräfte oder Administratoren.
 
@@ -160,15 +161,9 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
 1. Überprüfen Sie die Zusammenfassung Ihrer Auswahl.
 1. Klicken Sie auf **[!UICONTROL Übernehmen]**.
 
-   Die Benutzerliste zeigt jetzt für jeden ausgewählten Benutzer das monatliche Limit an. Neue Benutzer erhalten das Standardlimit von ihrer ersten Verwendung, falls Sie eines festlegen.
+   Die Benutzerliste zeigt jetzt für jeden ausgewählten Benutzer das monatliche Limit an.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### Wie die vorgeschlagene Grenze berechnet wird {#suggested-limit}
-
-Das vorgeschlagene Limit dividiert die monatlich verfügbaren Credits durch die Anzahl der berechtigten Benutzer und rundet das Ergebnis auf die nächsten 100 Credits ab. Verfügbare Guthaben pro Monat sind die verbleibenden Guthaben für die aktuelle Vertragslaufzeit dividiert durch die im Vertrag verbleibenden Monate. Berechtigte Benutzende sind Benutzende, die Zugriff auf Kollegen haben und nicht davon befreit sind. Mitarbeiter berechnet den Vorschlag bei Vertragsverlängerung neu.
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
 
 ## Grundlegendes zu Warnhinweisen und Einschränkungen {#alerts-and-enforcement}
 
