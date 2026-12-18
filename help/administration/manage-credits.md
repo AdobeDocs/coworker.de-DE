@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 1%
@@ -34,8 +34,6 @@ Verwenden Sie das Kreditmanagement in Adobe CX Enterprise Coworker, um zu sehen,
 >[!NOTE]
 >
 >Das Kreditmanagement wird allmählich eingeführt. Wenn **[!UICONTROL Credits]** in den **[!UICONTROL Admin-Einstellungen]** nicht angezeigt werden, verfügt Ihr Unternehmen noch nicht über diese.
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## Voraussetzungen {#before-you-begin}
 
@@ -64,8 +62,6 @@ Grenzwerte sind standardmäßig deaktiviert. Bis zum Festlegen eines Limits änd
 1. Klicken Sie auf **[!UICONTROL Guthaben]**.
 
    Die Seite **[!UICONTROL Guthaben]** wird mit zwei Registerkarten geöffnet: **[!UICONTROL Übersicht]** und **[!UICONTROL Zuteilungen]**.
-
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Kreditnutzung anzeigen {#view-credit-usage}
 
@@ -156,14 +152,10 @@ Legen Sie ein monatliches Kreditlimit fest, um zu steuern, wie viele Guthaben je
    * **[!UICONTROL Benutzerdefiniertes Limit]:** Geben Sie die Anzahl der Credits ein, die die ausgewählten Benutzer jeden Monat ausgeben können. Geben Sie beispielsweise 100 ein, um 50 ausgewählte Benutzer auf 100 Credits pro Monat zu begrenzen. Geben Sie 0 ein, damit ein Benutzer einen Kollegen öffnen kann, ihn jedoch daran hindert, Eingabeaufforderungen zu senden.
    * **[!UICONTROL Keine Beschränkung]:** Nehmen Sie die ausgewählten Benutzer von der Beschränkung aus. Ihre Verwendung wird weiterhin verfolgt. Verwenden Sie diese Option für Benutzer, die untersuchen müssen, was Kollegen tun können, z. B. Führungskräfte oder Administratoren.
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. Überprüfen Sie die Zusammenfassung Ihrer Auswahl.
 1. Klicken Sie auf **[!UICONTROL Übernehmen]**.
 
    Die Benutzerliste zeigt jetzt für jeden ausgewählten Benutzer das monatliche Limit an.
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## Grundlegendes zu Warnhinweisen und Einschränkungen {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ Berücksichtigen Sie Folgendes:
 * Die wöchentliche Zusammenfassung wird am Montag um 09:00 UTC gesendet. Es zeigt die Anzahl der Benutzerinnen und Benutzer bei 80 % oder mehr des Limits an und die Anzahl bei 100 %, ohne individuelle Namen. Man kann weder Tag noch Zeit ändern.
 * Benachrichtigungen werden an die Kanäle gesendet, die jede Person in ihren Benachrichtigungseinstellungen ausgewählt hat. Benutzende und Admins erhalten keine dedizierte E-Mail.
 * Warnhinweise auf Organisationsebene, z. B. wenn Ihre gesamte Organisation 80 % ihrer lizenzierten Credits erreicht, sind noch nicht verfügbar.
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 Wenn ein Benutzer blockiert wird, kann er ein Dialogfeld öffnen, in dem die Administratoren Ihres Unternehmens mit ihren Namen und E-Mail-Adressen aufgeführt sind. Um den Benutzer fortfahren zu lassen, [erhöhen oder entfernen Sie sein monatliches Limit](#set-credit-limits).
 
