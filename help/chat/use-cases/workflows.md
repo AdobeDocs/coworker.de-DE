@@ -308,7 +308,7 @@ Verwenden Sie den Coworker Chat, um Sendungen zu finden und zu aktualisieren, As
 **Verwandte Informationen**
 
 * [Erste Schritte mit Adobe Campaign](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/get-started){target="_blank"} bietet einen Überblick über Adobe Campaign v8.
-* [Mitarbeiter](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} bietet einen Überblick über Mitarbeiter und verfügbare Fähigkeiten in Adobe Campaign v8.
+* [Mitarbeiter](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/coworker){target="_blank"} bietet einen Überblick über Mitarbeiter und verfügbare Fähigkeiten in Adobe Campaign v8.
 * [Mitarbeiter in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} erklärt, wie Sie einen Mitarbeiter in Campaign Web öffnen, und listet vorgeschlagene Eingabeaufforderungen auf.
 
 ## Optimierung
